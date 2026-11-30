@@ -4964,6 +4964,59 @@
       "raisonnement": "Dans une shortlist marquée par des titres déjà sur-étendus ou à faible volume, Vicat présente le profil le plus sain de force tranquille avec une hausse mesurée (+0.77% ce jour, +3.97% sur 5 jours). C'est la seule valeur haussière prioritaire affichant un réel soutien en volume (1.11x) tout en terminant proche de ses plus hauts du jour (clôt@0.83). Le vent porteur de la séance américaine et la détente du VIX complètent favorablement ce flux spécifique sans dépendre d'un pur pari bêta.",
       "risque": "Exposition à un gap de week-end (trois nuits jusqu'à lundi matin) dans un contexte de VIX élevé (25.60) et de morosité macroéconomique sur la construction et le logement en France.",
       "prix_decision_17h": 65.4000015258789,
+      "prix_entree": 65.2,
+      "evaluation": {
+        "date_evaluation": "2026-11-30",
+        "prix_entree": 65.2,
+        "scenarios": {
+          "ouverture": {
+            "prix": 65.8,
+            "pnl_eur": 4.6,
+            "pnl_pct": 0.92
+          },
+          "premiere_demi_heure": {
+            "prix": 65.5,
+            "pnl_eur": 2.3,
+            "pnl_pct": 0.46
+          },
+          "mi_journee": {
+            "prix": 65.0,
+            "pnl_eur": -1.53,
+            "pnl_pct": -0.31
+          },
+          "h17": {
+            "prix": 64.1,
+            "pnl_eur": -8.44,
+            "pnl_pct": -1.69
+          }
+        }
+      }
+    },
+    {
+      "id": "2026-11-30_ERA.PA",
+      "date_achat": "2026-11-30",
+      "ticker": "ERA.PA",
+      "nom": "Eramet",
+      "allocation_eur": 500.0,
+      "conviction": 60,
+      "catalyseur": "Poursuite du flux acheteur de fin de séance dans le sillage d'une clôture au plus haut du jour.",
+      "raisonnement": "Le titre affiche le meilleur momentum de clôture de la shortlist (clôt@0.93) avec un volume de 0,80x, nettement supérieur à la moyenne d'une séance parisienne calme. La hausse du jour (+3,04 %) reste maîtrisée et soutenue par une tape US positive, traduisant un courant acheteur spécifique jusqu'à la cloche sans caractère parabolique.",
+      "risque": "Progression cumulée de +6,02 % sur 5 jours exposant à d'éventuelles prises de bénéfices à l'ouverture, dans un secteur minier sous surveillance (rapport EY sur la prudence des acteurs).",
+      "prix_decision_17h": 17.600000381469727,
+      "prix_entree": null,
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30_COV.PA",
+      "date_achat": "2026-11-30",
+      "ticker": "COV.PA",
+      "nom": "Covivio",
+      "allocation_eur": 500.0,
+      "conviction": 54,
+      "catalyseur": "Prolongation du rebond technique de fin de séance après une absorption complète des vendeurs en journée.",
+      "raisonnement": "Sur un secteur immobilier distinct des matériaux, Covivio montre une force tranquille : quasi stable sur la séance (-0,05 %) et non sur-étendue (+2,40 % sur 5 jours), l'action termine proche de son plus haut du jour (clôt@0.89) avec un volume correct de 0,67x. Ce rachat progressif en fin de journée dans une séance attentiste milite pour un léger prolongement haussier à l'ouverture.",
+      "risque": "Absence de catalyseur propre daté et sensibilité persistante de la foncière aux mouvements de taux obligataires durant la séance US.",
+      "prix_decision_17h": 43.599998474121094,
       "prix_entree": null,
       "evaluation": null
     }
