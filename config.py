@@ -68,8 +68,25 @@ COUT_TRANSACTION_PCT = float(os.getenv("COUT_TRANSACTION_PCT", "0.20"))
 SHORTLIST_N = 25
 # Fenêtre d'alerte « résultats imminents » (jours).
 FENETRE_RESULTATS_JOURS = 4
-# Indice de référence (benchmark) : CAC 40.
+# Indice de référence (benchmark) : CAC 40. C'est lui qui sert au calcul de
+# l'ALPHA (métriques, bilan, KPI de la page).
 INDICE_BENCHMARK = "^FCHI"
+
+# Benchmarks européens complémentaires, affichés sur les courbes de gains
+# cumulés (même capital « acheté chaque soir »). Choix des proxys, testés le
+# 2026-11-30 sur un an de données Yahoo :
+#  - indices introuvables ou biaisés : MSCI Europe n'existe pas sur Yahoo, et
+#    l'indice ^STOXX a un overnight artificiellement écrasé (écart-type 0.20%
+#    vs ~0.60% pour tout le reste) car son point de 9h00 est calculé alors que
+#    beaucoup de valeurs n'ont pas encore coté ;
+#  - on prend donc des ETF, dont le cours d'ouverture est un vrai prix de
+#    marché, CAPITALISANTS (un ETF distribuant chute le jour du détachement
+#    de dividende, ce qui fausserait l'overnight) et cotés sur EURONEXT (même
+#    calendrier de séances que le CAC et que nos titres ; corrélation 0.90).
+BENCHMARKS_EUROPE = {
+    "stoxx600": {"ticker": "MEUD.PA", "nom": "STOXX Europe 600"},   # Amundi Core STOXX Europe 600 Acc
+    "msci_europe": {"ticker": "IMAE.AS", "nom": "MSCI Europe"},     # iShares Core MSCI Europe Acc
+}
 
 # --- Filtre de régime ------------------------------------------------------
 # L'effet overnight s'affaiblit (voire s'inverse) en régime stressé. On module

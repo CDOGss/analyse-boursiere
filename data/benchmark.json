@@ -2,391 +2,1171 @@
   "2026-07-01": {
     "date_achat": "2026-06-30",
     "overnight_pct": -0.146,
-    "session_pct": -0.794
+    "session_pct": -0.794,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.285,
+        "session_pct": -0.333
+      },
+      "msci_europe": {
+        "overnight_pct": -0.321,
+        "session_pct": -0.504
+      }
+    }
   },
   "2026-07-02": {
     "date_achat": "2026-07-01",
     "overnight_pct": 0.076,
-    "session_pct": 1.65
+    "session_pct": 1.65,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.191,
+        "session_pct": 1.4
+      },
+      "msci_europe": {
+        "overnight_pct": -0.164,
+        "session_pct": 1.374
+      }
+    }
   },
   "2026-07-03": {
     "date_achat": "2026-07-02",
     "overnight_pct": 0.142,
-    "session_pct": 0.392
+    "session_pct": 0.392,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.424,
+        "session_pct": 0.659
+      },
+      "msci_europe": {
+        "overnight_pct": 0.4,
+        "session_pct": 0.666
+      }
+    }
   },
   "2026-07-06": {
     "date_achat": "2026-07-03",
     "overnight_pct": 0.139,
-    "session_pct": -0.331
+    "session_pct": -0.331,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.031,
+        "session_pct": -0.312
+      },
+      "msci_europe": {
+        "overnight_pct": 0.047,
+        "session_pct": -0.326
+      }
+    }
   },
   "2026-07-07": {
     "date_achat": "2026-07-06",
     "overnight_pct": 0.238,
-    "session_pct": -0.207
+    "session_pct": -0.207,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.031,
+        "session_pct": -0.61
+      },
+      "msci_europe": {
+        "overnight_pct": -0.114,
+        "session_pct": -0.683
+      }
+    }
   },
   "2026-07-08": {
     "date_achat": "2026-07-07",
     "overnight_pct": -0.557,
-    "session_pct": -2.09
+    "session_pct": -2.09,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.677,
+        "session_pct": -1.652
+      },
+      "msci_europe": {
+        "overnight_pct": -0.625,
+        "session_pct": -1.523
+      }
+    }
   },
   "2026-07-09": {
     "date_achat": "2026-07-08",
     "overnight_pct": 0.665,
-    "session_pct": 0.65
+    "session_pct": 0.65,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.704,
+        "session_pct": 0.88
+      },
+      "msci_europe": {
+        "overnight_pct": 0.674,
+        "session_pct": 0.863
+      }
+    }
   },
   "2026-07-10": {
     "date_achat": "2026-07-09",
     "overnight_pct": -0.031,
-    "session_pct": -0.002
+    "session_pct": -0.002,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.016,
+        "session_pct": 0.063
+      },
+      "msci_europe": {
+        "overnight_pct": 0.014,
+        "session_pct": -0.029
+      }
+    }
   },
   "2026-07-13": {
     "date_achat": "2026-07-10",
     "overnight_pct": -0.388,
-    "session_pct": 0.18
+    "session_pct": 0.18,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.159,
+        "session_pct": -0.032
+      },
+      "msci_europe": {
+        "overnight_pct": -0.139,
+        "session_pct": -0.034
+      }
+    }
   },
   "2026-07-14": {
     "date_achat": "2026-07-13",
     "overnight_pct": -0.91,
-    "session_pct": -0.174
+    "session_pct": -0.174,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.618,
+        "session_pct": 0.063
+      },
+      "msci_europe": {
+        "overnight_pct": -0.62,
+        "session_pct": 0.043
+      }
+    }
   },
   "2026-07-15": {
     "date_achat": "2026-07-14",
     "overnight_pct": 0.029,
-    "session_pct": 0.221
+    "session_pct": 0.221,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.111,
+        "session_pct": 0.19
+      },
+      "msci_europe": {
+        "overnight_pct": 0.111,
+        "session_pct": 0.178
+      }
+    }
   },
   "2026-07-16": {
     "date_achat": "2026-07-15",
     "overnight_pct": -0.019,
-    "session_pct": -0.584
+    "session_pct": -0.584,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.016,
+        "session_pct": 0.111
+      },
+      "msci_europe": {
+        "overnight_pct": -0.053,
+        "session_pct": 0.115
+      }
+    }
   },
   "2026-07-17": {
     "date_achat": "2026-07-16",
     "overnight_pct": -0.61,
-    "session_pct": -0.702
+    "session_pct": -0.702,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.49,
+        "session_pct": -0.332
+      },
+      "msci_europe": {
+        "overnight_pct": -0.609,
+        "session_pct": -0.355
+      }
+    }
   },
   "2026-07-20": {
     "date_achat": "2026-07-17",
     "overnight_pct": -0.269,
-    "session_pct": 0.131
+    "session_pct": 0.131,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.111,
+        "session_pct": -0.333
+      },
+      "msci_europe": {
+        "overnight_pct": -0.12,
+        "session_pct": -0.317
+      }
+    }
   },
   "2026-07-21": {
     "date_achat": "2026-07-20",
     "overnight_pct": 0.104,
-    "session_pct": 0.081
+    "session_pct": 0.081,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.35,
+        "session_pct": 0.604
+      },
+      "msci_europe": {
+        "overnight_pct": 0.396,
+        "session_pct": 0.608
+      }
+    }
   },
   "2026-07-22": {
     "date_achat": "2026-07-21",
     "overnight_pct": -0.096,
-    "session_pct": 1.037
+    "session_pct": 1.037,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.269,
+        "session_pct": 0.553
+      },
+      "msci_europe": {
+        "overnight_pct": -0.302,
+        "session_pct": 0.566
+      }
+    }
   },
   "2026-07-23": {
     "date_achat": "2026-07-22",
     "overnight_pct": -0.801,
-    "session_pct": -1.667
+    "session_pct": -1.667,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.456,
+        "session_pct": -1.132
+      },
+      "msci_europe": {
+        "overnight_pct": -0.515,
+        "session_pct": -1.192
+      }
+    }
   },
   "2026-07-24": {
     "date_achat": "2026-07-23",
     "overnight_pct": -0.174,
-    "session_pct": 0.444
+    "session_pct": 0.444,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.032,
+        "session_pct": 0.859
+      },
+      "msci_europe": {
+        "overnight_pct": 0.063,
+        "session_pct": 0.869
+      }
+    }
   },
   "2026-07-27": {
     "date_achat": "2026-07-24",
     "overnight_pct": 1.731,
-    "session_pct": 1.634
+    "session_pct": 1.634,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.82,
+        "session_pct": 0.032
+      },
+      "msci_europe": {
+        "overnight_pct": 0.871,
+        "session_pct": 0.01
+      }
+    }
   },
   "2026-07-28": {
     "date_achat": "2026-07-27",
     "overnight_pct": 0.488,
-    "session_pct": 0.522
+    "session_pct": 0.522,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.11,
+        "session_pct": 0.347
+      },
+      "msci_europe": {
+        "overnight_pct": 0.139,
+        "session_pct": 0.421
+      }
+    }
   },
   "2026-07-29": {
     "date_achat": "2026-07-28",
     "overnight_pct": 0.404,
-    "session_pct": -0.828
+    "session_pct": -0.828,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.251,
+        "session_pct": -0.33
+      },
+      "msci_europe": {
+        "overnight_pct": 0.214,
+        "session_pct": -0.386
+      }
+    }
   },
   "2026-07-30": {
     "date_achat": "2026-07-29",
     "overnight_pct": 0.025,
-    "session_pct": 1.06
+    "session_pct": 1.06,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.095,
+        "session_pct": 0.835
+      },
+      "msci_europe": {
+        "overnight_pct": 0.105,
+        "session_pct": 0.828
+      }
+    }
   },
   "2026-07-31": {
     "date_achat": "2026-07-30",
     "overnight_pct": 0.045,
-    "session_pct": 0.585
+    "session_pct": 0.585,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.484,
+        "session_pct": -0.172
+      },
+      "msci_europe": {
+        "overnight_pct": 0.493,
+        "session_pct": -0.157
+      }
+    }
   },
   "2026-08-03": {
     "date_achat": "2026-07-31",
     "overnight_pct": 0.671,
-    "session_pct": 1.357
+    "session_pct": 1.357,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.391,
+        "session_pct": 0.47
+      },
+      "msci_europe": {
+        "overnight_pct": 0.352,
+        "session_pct": 0.461
+      }
+    }
   },
   "2026-08-04": {
     "date_achat": "2026-08-03",
     "overnight_pct": 0.331,
-    "session_pct": 0.392
+    "session_pct": 0.392,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.639,
+        "session_pct": 0.732
+      },
+      "msci_europe": {
+        "overnight_pct": 0.648,
+        "session_pct": 0.776
+      }
+    }
   },
   "2026-08-05": {
     "date_achat": "2026-08-04",
     "overnight_pct": 0.204,
-    "session_pct": -0.013
+    "session_pct": -0.013,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.48,
+        "session_pct": 0.015
+      },
+      "msci_europe": {
+        "overnight_pct": 0.404,
+        "session_pct": 0.009
+      }
+    }
   },
   "2026-08-06": {
     "date_achat": "2026-08-05",
     "overnight_pct": 0.598,
-    "session_pct": 0.757
+    "session_pct": 0.757,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.34,
+        "session_pct": 0.263
+      },
+      "msci_europe": {
+        "overnight_pct": 0.38,
+        "session_pct": 0.174
+      }
+    }
   },
   "2026-08-07": {
     "date_achat": "2026-08-06",
     "overnight_pct": 0.145,
-    "session_pct": 0.374
+    "session_pct": 0.374,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.216,
+        "session_pct": 0.324
+      },
+      "msci_europe": {
+        "overnight_pct": 0.258,
+        "session_pct": 0.337
+      }
+    }
   },
   "2026-08-10": {
     "date_achat": "2026-08-07",
     "overnight_pct": -0.051,
-    "session_pct": 0.115
+    "session_pct": 0.115,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.015,
+        "session_pct": 0.0
+      },
+      "msci_europe": {
+        "overnight_pct": 0.042,
+        "session_pct": 0.019
+      }
+    }
   },
   "2026-08-11": {
     "date_achat": "2026-08-10",
     "overnight_pct": 0.004,
-    "session_pct": 0.175
+    "session_pct": 0.175,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.123,
+        "session_pct": -0.015
+      },
+      "msci_europe": {
+        "overnight_pct": 0.149,
+        "session_pct": 0.033
+      }
+    }
   },
   "2026-08-12": {
     "date_achat": "2026-08-11",
     "overnight_pct": -0.008,
-    "session_pct": -0.554
+    "session_pct": -0.554,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.231,
+        "session_pct": -0.123
+      },
+      "msci_europe": {
+        "overnight_pct": 0.187,
+        "session_pct": -0.135
+      }
+    }
   },
   "2026-08-13": {
     "date_achat": "2026-08-12",
     "overnight_pct": 0.318,
-    "session_pct": -0.139
+    "session_pct": -0.139,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.293,
+        "session_pct": 0.031
+      },
+      "msci_europe": {
+        "overnight_pct": 0.299,
+        "session_pct": 0.042
+      }
+    }
   },
   "2026-08-14": {
     "date_achat": "2026-08-13",
     "overnight_pct": 0.081,
-    "session_pct": -0.074
+    "session_pct": -0.074,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.123,
+        "session_pct": -0.169
+      },
+      "msci_europe": {
+        "overnight_pct": 0.107,
+        "session_pct": -0.168
+      }
+    }
   },
   "2026-08-17": {
     "date_achat": "2026-08-14",
     "overnight_pct": -0.095,
-    "session_pct": -0.6
+    "session_pct": -0.6,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.216,
+        "session_pct": -0.278
+      },
+      "msci_europe": {
+        "overnight_pct": 0.271,
+        "session_pct": -0.187
+      }
+    }
   },
   "2026-08-18": {
     "date_achat": "2026-08-17",
     "overnight_pct": -0.854,
-    "session_pct": -1.236
+    "session_pct": -1.236,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.247,
+        "session_pct": -0.758
+      },
+      "msci_europe": {
+        "overnight_pct": -0.225,
+        "session_pct": -0.684
+      }
+    }
   },
   "2026-08-19": {
     "date_achat": "2026-08-18",
     "overnight_pct": 0.163,
-    "session_pct": 0.08
+    "session_pct": 0.08,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.171,
+        "session_pct": -0.109
+      },
+      "msci_europe": {
+        "overnight_pct": 0.094,
+        "session_pct": -0.127
+      }
+    }
   },
   "2026-08-20": {
     "date_achat": "2026-08-19",
     "overnight_pct": 0.025,
-    "session_pct": -0.503
+    "session_pct": -0.503,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.094,
+        "session_pct": -0.062
+      },
+      "msci_europe": {
+        "overnight_pct": 0.052,
+        "session_pct": -0.156
+      }
+    }
   },
   "2026-08-21": {
     "date_achat": "2026-08-20",
     "overnight_pct": -0.088,
-    "session_pct": 0.439
+    "session_pct": 0.439,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.062,
+        "session_pct": 0.593
+      },
+      "msci_europe": {
+        "overnight_pct": 0.09,
+        "session_pct": 0.634
+      }
+    }
   },
   "2026-08-24": {
     "date_achat": "2026-08-21",
     "overnight_pct": -0.031,
-    "session_pct": -0.264
+    "session_pct": -0.264,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.124,
+        "session_pct": -0.016
+      },
+      "msci_europe": {
+        "overnight_pct": -0.132,
+        "session_pct": 0.028
+      }
+    }
   },
   "2026-08-25": {
     "date_achat": "2026-08-24",
     "overnight_pct": 0.546,
-    "session_pct": -0.083
+    "session_pct": -0.083,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.403,
+        "session_pct": 0.357
+      },
+      "msci_europe": {
+        "overnight_pct": 0.339,
+        "session_pct": 0.324
+      }
+    }
   },
   "2026-08-27": {
     "date_achat": "2026-08-25",
     "overnight_pct": 0.257,
-    "session_pct": -1.34
+    "session_pct": -1.34,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.015,
+        "session_pct": -0.68
+      },
+      "msci_europe": {
+        "overnight_pct": -0.084,
+        "session_pct": -0.759
+      }
+    }
   },
   "2026-08-28": {
     "date_achat": "2026-08-27",
     "overnight_pct": 0.828,
-    "session_pct": 1.022
+    "session_pct": 1.022,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.638,
+        "session_pct": 0.514
+      },
+      "msci_europe": {
+        "overnight_pct": 0.605,
+        "session_pct": 0.543
+      }
+    }
   },
   "2026-08-31": {
     "date_achat": "2026-08-28",
     "overnight_pct": 0.042,
-    "session_pct": -0.431
+    "session_pct": -0.431,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.062,
+        "session_pct": -0.759
+      },
+      "msci_europe": {
+        "overnight_pct": -0.117,
+        "session_pct": -0.822
+      }
+    }
   },
   "2026-09-01": {
     "date_achat": "2026-08-31",
     "overnight_pct": 0.166,
-    "session_pct": -0.624
+    "session_pct": -0.624,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.109,
+        "session_pct": -0.39
+      },
+      "msci_europe": {
+        "overnight_pct": 0.133,
+        "session_pct": -0.388
+      }
+    }
   },
   "2026-09-02": {
     "date_achat": "2026-09-01",
     "overnight_pct": -0.107,
-    "session_pct": -0.131
+    "session_pct": -0.131,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.0,
+        "session_pct": -0.313
+      },
+      "msci_europe": {
+        "overnight_pct": -0.029,
+        "session_pct": -0.242
+      }
+    }
   },
   "2026-09-03": {
     "date_achat": "2026-09-02",
     "overnight_pct": -0.064,
-    "session_pct": -0.117
+    "session_pct": -0.117,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.173,
+        "session_pct": 0.613
+      },
+      "msci_europe": {
+        "overnight_pct": 0.095,
+        "session_pct": 0.572
+      }
+    }
   },
   "2026-09-04": {
     "date_achat": "2026-09-03",
     "overnight_pct": -0.238,
-    "session_pct": -0.137
+    "session_pct": -0.137,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.156,
+        "session_pct": 0.109
+      },
+      "msci_europe": {
+        "overnight_pct": -0.175,
+        "session_pct": 0.038
+      }
+    }
   },
   "2026-09-22": {
     "date_achat": "2026-09-21",
     "overnight_pct": 0.26,
-    "session_pct": 0.21
+    "session_pct": 0.21,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.19,
+        "session_pct": 0.111
+      },
+      "msci_europe": {
+        "overnight_pct": 0.11,
+        "session_pct": 0.091
+      }
+    }
   },
   "2026-09-23": {
     "date_achat": "2026-09-22",
     "overnight_pct": 0.63,
-    "session_pct": -0.273
+    "session_pct": -0.273,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.442,
+        "session_pct": -0.347
+      },
+      "msci_europe": {
+        "overnight_pct": 0.474,
+        "session_pct": -0.359
+      }
+    }
   },
   "2026-09-24": {
     "date_achat": "2026-09-23",
     "overnight_pct": -0.426,
-    "session_pct": -0.317
+    "session_pct": -0.317,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.396,
+        "session_pct": -0.57
+      },
+      "msci_europe": {
+        "overnight_pct": -0.312,
+        "session_pct": -0.514
+      }
+    }
   },
   "2026-09-25": {
     "date_achat": "2026-09-24",
     "overnight_pct": 0.651,
-    "session_pct": -0.21
+    "session_pct": -0.21,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.637,
+        "session_pct": 0.35
+      },
+      "msci_europe": {
+        "overnight_pct": 0.725,
+        "session_pct": 0.391
+      }
+    }
   },
   "2026-09-28": {
     "date_achat": "2026-09-25",
     "overnight_pct": 0.41,
-    "session_pct": 0.334
+    "session_pct": 0.334,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.159,
+        "session_pct": -0.016
+      },
+      "msci_europe": {
+        "overnight_pct": 0.197,
+        "session_pct": -0.082
+      }
+    }
   },
   "2026-09-29": {
     "date_achat": "2026-09-28",
     "overnight_pct": 0.095,
-    "session_pct": -0.121
+    "session_pct": -0.121,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.222,
+        "session_pct": -0.079
+      },
+      "msci_europe": {
+        "overnight_pct": 0.27,
+        "session_pct": -0.053
+      }
+    }
   },
   "2026-09-30": {
     "date_achat": "2026-09-29",
     "overnight_pct": -0.021,
-    "session_pct": -0.9
+    "session_pct": -0.9,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.492,
+        "session_pct": -0.461
+      },
+      "msci_europe": {
+        "overnight_pct": 0.487,
+        "session_pct": -0.487
+      }
+    }
   },
   "2026-10-01": {
     "date_achat": "2026-09-30",
     "overnight_pct": -0.638,
-    "session_pct": -1.406
+    "session_pct": -1.406,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.718,
+        "session_pct": -1.292
+      },
+      "msci_europe": {
+        "overnight_pct": -0.698,
+        "session_pct": -1.264
+      }
+    }
   },
   "2026-10-02": {
     "date_achat": "2026-10-01",
     "overnight_pct": 0.161,
-    "session_pct": 1.127
+    "session_pct": 1.127,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.162,
+        "session_pct": 0.743
+      },
+      "msci_europe": {
+        "overnight_pct": 0.162,
+        "session_pct": 0.746
+      }
+    }
   },
   "2026-10-05": {
     "date_achat": "2026-10-02",
     "overnight_pct": -0.624,
-    "session_pct": -0.692
+    "session_pct": -0.692,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.385,
+        "session_pct": 0.321
+      },
+      "msci_europe": {
+        "overnight_pct": 0.443,
+        "session_pct": 0.273
+      }
+    }
   },
   "2026-10-06": {
     "date_achat": "2026-10-05",
     "overnight_pct": 0.304,
-    "session_pct": 0.214
+    "session_pct": 0.214,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.576,
+        "session_pct": 0.496
+      },
+      "msci_europe": {
+        "overnight_pct": 0.544,
+        "session_pct": 0.418
+      }
+    }
   },
   "2026-10-07": {
     "date_achat": "2026-10-06",
     "overnight_pct": -0.661,
-    "session_pct": -1.219
+    "session_pct": -1.219,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.414,
+        "session_pct": -0.987
+      },
+      "msci_europe": {
+        "overnight_pct": -0.372,
+        "session_pct": -0.88
+      }
+    }
   },
   "2026-10-09": {
     "date_achat": "2026-10-08",
     "overnight_pct": 0.8,
-    "session_pct": 0.887
+    "session_pct": 0.887,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.778,
+        "session_pct": 1.037
+      },
+      "msci_europe": {
+        "overnight_pct": 0.816,
+        "session_pct": 1.018
+      }
+    }
   },
   "2026-10-12": {
     "date_achat": "2026-10-09",
     "overnight_pct": 0.3,
-    "session_pct": 0.261
+    "session_pct": 0.261,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.401,
+        "session_pct": 0.641
+      },
+      "msci_europe": {
+        "overnight_pct": 0.375,
+        "session_pct": 0.643
+      }
+    }
   },
   "2026-10-13": {
     "date_achat": "2026-10-12",
     "overnight_pct": 0.263,
-    "session_pct": -0.123
+    "session_pct": -0.123,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.335,
+        "session_pct": -0.112
+      },
+      "msci_europe": {
+        "overnight_pct": 0.324,
+        "session_pct": -0.131
+      }
+    }
   },
   "2026-10-14": {
     "date_achat": "2026-10-13",
     "overnight_pct": 0.321,
-    "session_pct": 0.522
+    "session_pct": 0.522,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.303,
+        "session_pct": 0.447
+      },
+      "msci_europe": {
+        "overnight_pct": 0.31,
+        "session_pct": 0.489
+      }
+    }
   },
   "2026-10-15": {
     "date_achat": "2026-10-14",
     "overnight_pct": -0.25,
-    "session_pct": 0.551
+    "session_pct": 0.551,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.508,
+        "session_pct": 0.333
+      },
+      "msci_europe": {
+        "overnight_pct": -0.521,
+        "session_pct": 0.333
+      }
+    }
   },
   "2026-10-30": {
     "date_achat": "2026-10-29",
     "overnight_pct": 0.048,
-    "session_pct": -0.139
+    "session_pct": -0.139,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.281,
+        "session_pct": -0.437
+      },
+      "msci_europe": {
+        "overnight_pct": -0.251,
+        "session_pct": -0.364
+      }
+    }
   },
   "2026-11-03": {
     "date_achat": "2026-11-02",
     "overnight_pct": -0.619,
-    "session_pct": 0.036
+    "session_pct": 0.036,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.857,
+        "session_pct": -0.716
+      },
+      "msci_europe": {
+        "overnight_pct": -0.686,
+        "session_pct": -0.657
+      }
+    }
   },
   "2026-11-04": {
     "date_achat": "2026-11-03",
     "overnight_pct": 0.177,
-    "session_pct": 2.233
+    "session_pct": 2.233,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.392,
+        "session_pct": 2.024
+      },
+      "msci_europe": {
+        "overnight_pct": 0.49,
+        "session_pct": 1.985
+      }
+    }
   },
   "2026-11-06": {
     "date_achat": "2026-11-04",
     "overnight_pct": -0.891,
-    "session_pct": -0.537
+    "session_pct": -0.537,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -1.999,
+        "session_pct": -1.568
+      },
+      "msci_europe": {
+        "overnight_pct": -1.881,
+        "session_pct": -1.433
+      }
+    }
   },
   "2026-11-09": {
     "date_achat": "2026-11-06",
     "overnight_pct": -0.392,
-    "session_pct": 1.219
+    "session_pct": 1.219,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.031,
+        "session_pct": 1.328
+      },
+      "msci_europe": {
+        "overnight_pct": -0.043,
+        "session_pct": 1.359
+      }
+    }
   },
   "2026-11-10": {
     "date_achat": "2026-11-09",
     "overnight_pct": 0.884,
-    "session_pct": 0.855
+    "session_pct": 0.855,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.956,
+        "session_pct": 0.293
+      },
+      "msci_europe": {
+        "overnight_pct": 0.921,
+        "session_pct": 0.248
+      }
+    }
   },
   "2026-11-11": {
     "date_achat": "2026-11-10",
     "overnight_pct": 0.576,
-    "session_pct": 0.393
+    "session_pct": 0.393,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.707,
+        "session_pct": 0.707
+      },
+      "msci_europe": {
+        "overnight_pct": 0.778,
+        "session_pct": 0.76
+      }
+    }
   },
   "2026-11-12": {
     "date_achat": "2026-11-11",
     "overnight_pct": 0.398,
-    "session_pct": 0.447
+    "session_pct": 0.447,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.427,
+        "session_pct": 0.214
+      },
+      "msci_europe": {
+        "overnight_pct": 0.449,
+        "session_pct": 0.116
+      }
+    }
   },
   "2026-11-13": {
     "date_achat": "2026-11-12",
     "overnight_pct": -0.213,
-    "session_pct": 0.151
+    "session_pct": 0.151,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.289,
+        "session_pct": 0.0
+      },
+      "msci_europe": {
+        "overnight_pct": -0.319,
+        "session_pct": 0.037
+      }
+    }
   },
   "2026-11-16": {
     "date_achat": "2026-11-13",
     "overnight_pct": 0.198,
-    "session_pct": 0.057
+    "session_pct": 0.057,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.0,
+        "session_pct": -0.305
+      },
+      "msci_europe": {
+        "overnight_pct": 0.079,
+        "session_pct": -0.268
+      }
+    }
   },
   "2026-11-20": {
     "date_achat": "2026-11-19",
     "overnight_pct": -0.749,
-    "session_pct": -1.536
+    "session_pct": -1.536,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.777,
+        "session_pct": -1.997
+      },
+      "msci_europe": {
+        "overnight_pct": -0.841,
+        "session_pct": -2.081
+      }
+    }
   },
   "2026-11-24": {
     "date_achat": "2026-11-23",
     "overnight_pct": 0.213,
-    "session_pct": -0.072
+    "session_pct": -0.072,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.19,
+        "session_pct": -0.777
+      },
+      "msci_europe": {
+        "overnight_pct": 0.149,
+        "session_pct": -0.583
+      }
+    }
   },
   "2026-11-25": {
     "date_achat": "2026-11-24",
     "overnight_pct": 0.68,
-    "session_pct": -0.261
+    "session_pct": -0.261,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.415,
+        "session_pct": -1.055
+      },
+      "msci_europe": {
+        "overnight_pct": 0.329,
+        "session_pct": -1.065
+      }
+    }
   },
   "2026-11-27": {
     "date_achat": "2026-11-26",
     "overnight_pct": -0.027,
-    "session_pct": 0.669
+    "session_pct": 0.669,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": 0.761,
+        "session_pct": 1.062
+      },
+      "msci_europe": {
+        "overnight_pct": 0.818,
+        "session_pct": 1.092
+      }
+    }
   }
 }

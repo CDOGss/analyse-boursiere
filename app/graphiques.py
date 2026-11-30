@@ -28,11 +28,19 @@ def _cumul(valeurs: list[float]) -> list[float]:
     return sortie
 
 
+# Benchmarks européens tracés en plus du CAC (même ordre/couleurs que la page)
+COULEURS_EUROPE = {"stoxx600": "#7b6fd6", "msci_europe": "#e07a2e"}
+TIRETS_EUROPE = {"stoxx600": (0, (1.5, 3)), "msci_europe": (0, (7, 3, 1.5, 3))}
+
+
 def _series():
-    """Construit les séries journalières (dates, P&L par scénario, frais, CAC€)."""
+    """Construit les séries journalières (dates, P&L par scénario, frais, et
+    P&L en € du même capital placé sur chaque benchmark)."""
     jours = bilan._jours()
     refs = benchmark.references()
     dates, pnl, frais, cac_ref = [], {s: [] for s in bilan.SCENARIOS}, [], []
+    europe = {code: [] for code in config.BENCHMARKS_EUROPE}
+    cle = config.BENCH_CLE_REFERENCE
     for date, b in jours.items():
         dates.append(date)
         for s in bilan.SCENARIOS:
@@ -42,19 +50,27 @@ def _series():
         capital = b["n"] * config.ALLOCATION_PAR_ACTION
         # Benchmark comparable à la sortie de référence (overnight si l'on
         # revend à l'ouverture, séance complète si l'on garde jusqu'à 17h).
-        cac_ref.append(capital * ref[config.BENCH_CLE_REFERENCE] / 100 if ref else 0.0)
-    return dates, pnl, frais, cac_ref
+        cac_ref.append(capital * ref[cle] / 100 if ref else 0.0)
+        autres = (ref or {}).get("autres", {})
+        for code in europe:
+            r = autres.get(code)
+            europe[code].append(capital * r[cle] / 100 if r else 0.0)
+    return dates, pnl, frais, cac_ref, europe
 
 
 def _style_dates(ax, dates):
-    ax.set_xticks(range(len(dates)))
-    ax.set_xticklabels([d[5:] for d in dates], rotation=45, ha="right", fontsize=8)
+    # ~14 étiquettes max (la dernière toujours visible) : au-delà, elles se
+    # chevauchent et l'axe devient illisible.
+    pas = max(1, -(-len(dates) // 14))
+    idx = sorted(set(range(0, len(dates), pas)) | {len(dates) - 1})
+    ax.set_xticks(idx)
+    ax.set_xticklabels([dates[i][5:] for i in idx], rotation=45, ha="right", fontsize=8)
     ax.axhline(0, color=GRIS, linewidth=0.8)
     ax.grid(True, axis="y", alpha=0.3)
 
 
 def generer() -> list[str]:
-    dates, pnl, frais, cac_ref = _series()
+    dates, pnl, frais, cac_ref, europe = _series()
     chemins: list[str] = []
     if not dates:
         return chemins
@@ -64,17 +80,21 @@ def generer() -> list[str]:
     cum_strat = _cumul(net_ref)
     cum_cac = _cumul(cac_ref)
     fig, ax = plt.subplots(figsize=(9, 4.5))
-    ax.plot(range(len(dates)), cum_strat, marker="o", color=BLEU,
+    ax.plot(range(len(dates)), cum_strat, marker="o", markersize=3, color=BLEU,
             linewidth=2, label=f"Stratégie ({bilan.LIB_REF.lower()}, net de frais)")
-    ax.plot(range(len(dates)), cum_cac, marker="s", color=GRIS,
+    ax.plot(range(len(dates)), cum_cac, color=GRIS,
             linewidth=1.6, linestyle="--", label="CAC 40 (acheté chaque soir)")
+    for code, serie in europe.items():
+        ax.plot(range(len(dates)), _cumul(serie), color=COULEURS_EUROPE.get(code, GRIS),
+                linewidth=1.5, linestyle=TIRETS_EUROPE.get(code, ":"),
+                label=f"{config.BENCHMARKS_EUROPE[code]['nom']} (même capital)")
     ax.fill_between(range(len(dates)), cum_strat, cum_cac,
                     where=[a >= b for a, b in zip(cum_strat, cum_cac)],
                     color=VERT, alpha=0.15)
     ax.fill_between(range(len(dates)), cum_strat, cum_cac,
                     where=[a < b for a, b in zip(cum_strat, cum_cac)],
                     color=ROUGE, alpha=0.15)
-    ax.set_title("P&L cumulé : stratégie vs CAC 40")
+    ax.set_title("P&L cumulé : stratégie vs CAC 40 et indices européens")
     ax.set_ylabel("€ cumulés")
     ax.legend(fontsize=8)
     _style_dates(ax, dates)
@@ -121,10 +141,13 @@ def _ecrire_md() -> None:
 _Mis à jour à chaque exécution. Apparaissent dès les premières positions évaluées.
 Sortie de référence : **{lib}**._
 
-## P&L cumulé : stratégie (net de frais) vs CAC 40
+## P&L cumulé : stratégie (net de frais) vs CAC 40, STOXX Europe 600, MSCI Europe
 ![P&L cumulé](graph_cumul.png)
 
 Zone verte = la stratégie bat le CAC 40 ; zone rouge = elle fait moins bien.
+Les indices européens sont mesurés via des ETF capitalisants cotés sur Euronext
+(MEUD.PA pour le STOXX 600, IMAE.AS pour le MSCI Europe), même capital acheté
+chaque soir.
 
 ## Plus / moins-values par jour (revente à l'{lib})
 ![Journalier](graph_journalier.png)

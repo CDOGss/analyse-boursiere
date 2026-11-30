@@ -15,6 +15,7 @@
     --grid:rgba(255,255,255,.06); --axis:rgba(255,255,255,.16); --border:rgba(255,255,255,.08);
     --good:#00e676; --bad:#ff5470; --warning:#ffb300;
     --series-strat:#00f2fe; --series-cac:#6f7688;
+    --series-stoxx:#9085e9; --series-msci:#e8833a;
   }
   *{box-sizing:border-box; margin:0; padding:0}
   body{
@@ -63,15 +64,17 @@
   /* Legend */
   .legend{display:flex; gap:20px; flex-wrap:wrap; font-size:13.5px; color:var(--text-2); margin-bottom:8px}
   .legend .k{display:inline-flex; align-items:center; gap:8px}
-  .swatch{width:22px; height:3px; border-radius:2px; display:inline-block}
+  .swatch{width:26px; height:8px; display:inline-block; vertical-align:middle}
   /* Chart */
   .chartbox{position:relative; width:100%}
   svg{display:block; width:100%; height:auto; overflow:visible}
   .tt{position:absolute; pointer-events:none; background:rgba(15,17,26,.92); border:1px solid rgba(0,242,254,.35);
-    box-shadow:0 8px 28px rgba(0,0,0,.5); border-radius:12px; padding:10px 13px; font-size:12.5px; min-width:158px;
+    box-shadow:0 8px 28px rgba(0,0,0,.5); border-radius:12px; padding:10px 13px; font-size:12.5px; min-width:220px;
     opacity:0; transition:opacity .08s; transform:translate(-50%,-116%); z-index:5; backdrop-filter:blur(6px)}
   .tt .d{color:var(--muted); font-size:11.5px; margin-bottom:5px}
-  .tt .r{display:flex; justify-content:space-between; gap:16px; line-height:1.7}
+  .tt .r{display:flex; justify-content:space-between; align-items:center; gap:16px; line-height:1.7; white-space:nowrap}
+  .tt .r span{display:inline-flex; align-items:center; gap:6px}
+  .tt .swatch{width:18px}
   .tt .r b{font-variant-numeric:tabular-nums}
   /* Exit chips */
   .chips{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:16px}
@@ -127,6 +130,22 @@ const SCEN=[["ouverture","Ouverture"],["premiere_demi_heure","9h30"],["mi_journe
 // Sortie de référence (cf. config.SCENARIO_REFERENCE) et clé de benchmark
 // comparable : overnight_pct = clôture→ouverture, session_pct = clôture→clôture.
 const REF="ouverture", LIB_REF="ouverture", BENCH_REF="overnight_pct";
+// Benchmarks tracés sur la courbe (même capital « acheté chaque soir »).
+// Le CAC 40 est à la racine de benchmark.json (c'est lui qui sert à l'alpha) ;
+// les indices européens sont sous « autres » (cf. config.BENCHMARKS_EUROPE).
+// Chaque série a sa couleur ET son motif de pointillés : lisible sans couleur.
+const BENCHES=[
+  {key:"cac",         lib:"CAC 40",           color:"--series-cac",   dash:"6 5"},
+  {key:"stoxx600",    lib:"STOXX Europe 600", color:"--series-stoxx", dash:"2 4"},
+  {key:"msci_europe", lib:"MSCI Europe",      color:"--series-msci",  dash:"11 4 2 4"},
+];
+const benchPct=(ref,key)=>{
+  if(!ref) return null;
+  const v= key==="cac"? ref[BENCH_REF] : (ref.autres&&ref.autres[key]? ref.autres[key][BENCH_REF] : null);
+  return v==null? null : v;
+};
+const swatch=(color,dash)=>`<svg class="swatch" viewBox="0 0 26 8"><line x1="1" y1="4" x2="25" y2="4"
+  stroke="var(${color})" stroke-width="${dash?2.2:3}" stroke-linecap="round" ${dash?`stroke-dasharray="${dash}"`:''}/></svg>`;
 
 const $=s=>document.querySelector(s);
 const eur=x=>(x>=0?"+":"−")+Math.abs(x).toFixed(2).replace(".",",")+" €";
@@ -167,8 +186,11 @@ function aggregate(positions, bench){
     const b=days[d]; const capital=b.n*ALLOC; const fees=b.n*ALLOC*FEE_PCT/100;
     const netRef=b.s[REF]!=null? b.s[REF]-fees : null;
     const ref=bench&&bench[d]? bench[d] : null;
-    const cacRef=ref&&ref[BENCH_REF]!=null? capital*ref[BENCH_REF]/100 : null;
-    return {...b, capital, fees, netRef, cacRef,
+    const cacRef=benchPct(ref,"cac")!=null? capital*benchPct(ref,"cac")/100 : null;
+    // P&L du même capital placé sur chaque benchmark ce jour-là (€)
+    const benchEur={};
+    for(const B of BENCHES){ const v=benchPct(ref,B.key); benchEur[B.key]= v==null? null : capital*v/100; }
+    return {...b, capital, fees, netRef, cacRef, benchEur,
             alphaRef:(netRef!=null&&cacRef!=null)? netRef-cacRef : null,
             r:(netRef!=null&&capital>0)? netRef/capital : null};
   });
@@ -224,11 +246,11 @@ function render(positions, bench){
   </div>`;
 
   html+=`<section class="card"><div class="sec-h">
-      <h2>Gains cumulés — Stratégie vs CAC 40</h2>
-      <span class="note">P&L net cumulé à la revente de référence (${LIB_REF}, €)</span></div>
+      <h2>Gains cumulés — Stratégie vs indices</h2>
+      <span class="note">€ cumulés, revente à l'${LIB_REF} · indices : même capital acheté chaque soir</span></div>
       <div class="legend">
-        <span class="k"><span class="swatch" style="background:var(--series-strat)"></span>Stratégie (net)</span>
-        <span class="k"><span class="swatch" style="background:var(--series-cac)"></span>CAC 40 (même capital)</span>
+        <span class="k">${swatch("--series-strat",null)}Stratégie (net)</span>
+        ${BENCHES.map(B=>`<span class="k">${swatch(B.color,B.dash)}${B.lib}</span>`).join("")}
       </div>
       <div class="chartbox" id="chartbox"></div></section>`;
 
@@ -269,11 +291,18 @@ function render(positions, bench){
   html+=`</tbody></table></div></section>`;
   c.innerHTML=html;
 
-  const pts=[]; let cs=0, cc=0;
+  const pts=[]; let cs=0; const cum={};
+  for(const B of BENCHES) cum[B.key]=0;
   for(const r of rows){
     if(r.netRef==null) continue;
-    cs+=r.netRef; cc+=(r.cacRef!=null?r.cacRef:0);
-    pts.push({date:r.date, strat:cs, cac:(r.cacRef!=null?cc:null)});
+    cs+=r.netRef;
+    const p={date:r.date, strat:cs};
+    for(const B of BENCHES){
+      const v=r.benchEur[B.key];
+      if(v!=null) cum[B.key]+=v;
+      p[B.key]= v!=null? cum[B.key] : null;   // trou si l'indice manque ce jour-là
+    }
+    pts.push(p);
   }
   drawChart(pts);
 }
@@ -288,7 +317,7 @@ function drawChart(pts){
   const W=1000, H=350, PL=54, PR=64, PT=20, PB=36;
   const css=getComputedStyle(document.documentElement);
   const col=n=>css.getPropertyValue(n).trim();
-  const ys=pts.flatMap(p=>[p.strat,p.cac]).filter(v=>v!=null);
+  const ys=pts.flatMap(p=>[p.strat,...BENCHES.map(B=>p[B.key])]).filter(v=>v!=null);
   let ymin=Math.min(0,...ys), ymax=Math.max(0,...ys);
   if(ymin===ymax){ymin-=1;ymax+=1;}
   const pad=(ymax-ymin)*0.12; ymin-=pad; ymax+=pad;
@@ -315,8 +344,11 @@ function drawChart(pts){
     let d="", pen=false;
     seg.forEach(s=>{ if(s==null){pen=false;return;} d+=(pen?"L":"M")+s+" "; pen=true; });
     if(!d) return "";
-    return `<path d="${d}" fill="none" stroke="${color}" stroke-width="${dash?2:2.75}" ${dash?'stroke-dasharray="6 5"':''} stroke-linejoin="round" stroke-linecap="round"/>`;
+    return `<path d="${d}" fill="none" stroke="${color}" stroke-width="${dash?1.9:2.75}" ${dash?`stroke-dasharray="${dash}"`:''} stroke-linejoin="round" stroke-linecap="round"/>`;
   };
+  // Benchmarks : lignes seules (des points sur 4 séries × 80 séances = bruit) ;
+  // la stratégie garde ses points, c'est elle qu'on lit.
+  const benchLines=BENCHES.map(B=>path(B.key,col(B.color),B.dash)).join("");
   const dots=(key,color)=>pts.map((p,i)=>p[key]==null?"":
     `<circle cx="${X(i)}" cy="${Y(p[key])}" r="${pts.length<=1?4.5:3.2}" fill="${color}" stroke="${col('--bg-card-solid')}" stroke-width="1.5"/>`).join("");
   const last=pts.length-1;
@@ -335,9 +367,9 @@ function drawChart(pts){
     </defs>
     ${grid}${base}${ylab}${xlab}
     <path d="${area}" fill="url(#gstrat)"/>
-    ${path('cac',col('--series-cac'),true)}
+    ${benchLines}
     <g filter="url(#glow)">${path('strat',col('--series-strat'),false)}</g>
-    ${dots('cac',col('--series-cac'))}${dots('strat',col('--series-strat'))}
+    ${dots('strat',col('--series-strat'))}
     ${endLbl}
     <rect id="hit" x="${PL}" y="${PT}" width="${W-PL-PR}" height="${H-PT-PB}" fill="transparent"/>
     <line id="cross" x1="0" y1="${PT}" x2="0" y2="${H-PB}" stroke="${col('--axis')}" stroke-width="1" opacity="0"/>
@@ -352,7 +384,8 @@ function drawChart(pts){
     tt.style.left=(X(i)/W*r.width)+"px"; tt.style.top=(Y(p.strat)/H*r.height)+"px"; tt.style.opacity="1";
     tt.innerHTML=`<div class="d">${p.date}</div>
       <div class="r"><span style="color:var(--series-strat)">Stratégie</span><b class="${cls(p.strat)}">${eur(p.strat)}</b></div>
-      ${p.cac!=null?`<div class="r"><span style="color:var(--series-cac)">CAC 40</span><b class="${cls(p.cac)}">${eur(p.cac)}</b></div>`:''}`;
+      ${BENCHES.map(B=>p[B.key]==null?'':
+        `<div class="r"><span>${swatch(B.color,B.dash)} ${B.lib}</span><b class="${cls(p[B.key])}">${eur(p[B.key])}</b></div>`).join("")}`;
   });
   hit.addEventListener("mouseleave",()=>{ tt.style.opacity="0"; cross.setAttribute("opacity","0"); });
 }
