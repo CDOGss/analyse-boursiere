@@ -5081,8 +5081,33 @@
       "raisonnement": "Altarea affiche une force régulière sans emballement (+2,47% sur la séance, +6,10% sur 5 jours) tout en terminant tout près de son plus haut du jour (clôt@0.92). Son ratio de volume de 0,83x est nettement supérieur à la moyenne des valeurs de la cote aujourd'hui, ce qui traduit un réel intérêt acheteur spécifique au titre avant la clôture.",
       "risque": "Retournement nocturne de la tape américaine ou rebond des rendements obligataires pénalisant les foncières dès l'ouverture.",
       "prix_decision_17h": 74.80000305175781,
-      "prix_entree": null,
-      "evaluation": null
+      "prix_entree": 75.4,
+      "evaluation": {
+        "date_evaluation": "2026-12-02",
+        "prix_entree": 75.4,
+        "scenarios": {
+          "ouverture": {
+            "prix": 75.1,
+            "pnl_eur": -1.99,
+            "pnl_pct": -0.4
+          },
+          "premiere_demi_heure": {
+            "prix": 75.0,
+            "pnl_eur": -2.65,
+            "pnl_pct": -0.53
+          },
+          "mi_journee": {
+            "prix": 75.3,
+            "pnl_eur": -0.66,
+            "pnl_pct": -0.13
+          },
+          "h17": {
+            "prix": 75.3,
+            "pnl_eur": -0.66,
+            "pnl_pct": -0.13
+          }
+        }
+      }
     },
     {
       "id": "2026-12-01_MMT.PA",
@@ -5095,6 +5120,59 @@
       "raisonnement": "Le titre illustre une force tranquille idéale pour l'overnight : une hausse mesurée (+1,44% ce jour et +1,44% sur 5 jours, zéro sur-extension) combinée à une clôture proche du plus haut (clôt@0.88) et un volume relatif solide de 0,64x. Le flux d'actualité du jour sur le dynamisme des entrées en salles de cinéma et des distributeurs soutient également la tonalité du secteur média.",
       "risque": "Volume absolu plus modeste sur les valeurs moyennes pouvant limiter l'amplitude du gap d'ouverture en cas d'absence de relais acheteur à 9h.",
       "prix_decision_17h": 11.260000228881836,
+      "prix_entree": 11.26,
+      "evaluation": {
+        "date_evaluation": "2026-12-02",
+        "prix_entree": 11.26,
+        "scenarios": {
+          "ouverture": {
+            "prix": 11.3,
+            "pnl_eur": 1.78,
+            "pnl_pct": 0.36
+          },
+          "premiere_demi_heure": {
+            "prix": 11.3,
+            "pnl_eur": 1.78,
+            "pnl_pct": 0.36
+          },
+          "mi_journee": {
+            "prix": 11.46,
+            "pnl_eur": 8.88,
+            "pnl_pct": 1.78
+          },
+          "h17": {
+            "prix": 11.52,
+            "pnl_eur": 11.55,
+            "pnl_pct": 2.31
+          }
+        }
+      }
+    },
+    {
+      "id": "2026-12-02_RCO.PA",
+      "date_achat": "2026-12-02",
+      "ticker": "RCO.PA",
+      "nom": "Rémy Cointreau",
+      "allocation_eur": 500.0,
+      "conviction": 61,
+      "catalyseur": "Prolongement d'un flux acheteur ciblé sur les spiritueux avec un volume supérieur à la moyenne (1,03x) et une clôture dans le haut du range.",
+      "raisonnement": "Le titre affiche une force tranquille (+1,20% sur la séance, +1,46% sur 5 jours), évitant tout risque de sur-extension et de prise de bénéfices à l'ouverture malgré la forte hausse du CAC 40. Son ratio de volume à 1,03x combiné à une clôture à 0,86 dans le range témoigne d'un intérêt acheteur spécifique, confirmé dans le secteur par la clôture au plus-haut de Pernod Ricard (clôt@1.00).",
+      "risque": "Un éventuel accès de faiblesse généralisé sur les marchés américains ce soir pourrait peser sur l'appétit pour le risque européen dès l'ouverture.",
+      "prix_decision_17h": 59.0,
+      "prix_entree": null,
+      "evaluation": null
+    },
+    {
+      "id": "2026-12-02_MMT.PA",
+      "date_achat": "2026-12-02",
+      "ticker": "MMT.PA",
+      "nom": "Métropole Télévision (M6))",
+      "allocation_eur": 500.0,
+      "conviction": 59,
+      "catalyseur": "Clôture exactement au plus-haut du jour (clôt@1.00) signalant une pression acheteuse persistante jusqu'au fixing.",
+      "raisonnement": "Dans un secteur des médias bien orienté en fin de séance (TF1 à clôt@0.91 et Publicis à clôt@0.96), M6 signe une clôture parfaite à 1,00 avec un volume correct de 0,71x. La progression reste mesurée (+2,31% sur le jour et +5,30% sur 5 jours) et le titre reste peu corrélé au repli du Nasdaq ce soir.",
+      "risque": "Un volume relatif modéré (0,71x) et la possibilité d'un reflux technique à l'ouverture après cinq séances positives (+5,30%).",
+      "prix_decision_17h": 11.520000457763672,
       "prix_entree": null,
       "evaluation": null
     }
