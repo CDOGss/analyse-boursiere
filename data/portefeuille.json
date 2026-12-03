@@ -5159,8 +5159,33 @@
       "raisonnement": "Le titre affiche une force tranquille (+1,20% sur la séance, +1,46% sur 5 jours), évitant tout risque de sur-extension et de prise de bénéfices à l'ouverture malgré la forte hausse du CAC 40. Son ratio de volume à 1,03x combiné à une clôture à 0,86 dans le range témoigne d'un intérêt acheteur spécifique, confirmé dans le secteur par la clôture au plus-haut de Pernod Ricard (clôt@1.00).",
       "risque": "Un éventuel accès de faiblesse généralisé sur les marchés américains ce soir pourrait peser sur l'appétit pour le risque européen dès l'ouverture.",
       "prix_decision_17h": 59.0,
-      "prix_entree": null,
-      "evaluation": null
+      "prix_entree": 58.85,
+      "evaluation": {
+        "date_evaluation": "2026-12-03",
+        "prix_entree": 58.85,
+        "scenarios": {
+          "ouverture": {
+            "prix": 59.35,
+            "pnl_eur": 4.25,
+            "pnl_pct": 0.85
+          },
+          "premiere_demi_heure": {
+            "prix": 59.4,
+            "pnl_eur": 4.67,
+            "pnl_pct": 0.93
+          },
+          "mi_journee": {
+            "prix": 58.75,
+            "pnl_eur": -0.85,
+            "pnl_pct": -0.17
+          },
+          "h17": {
+            "prix": 58.0,
+            "pnl_eur": -7.22,
+            "pnl_pct": -1.44
+          }
+        }
+      }
     },
     {
       "id": "2026-12-02_MMT.PA",
@@ -5173,6 +5198,45 @@
       "raisonnement": "Dans un secteur des médias bien orienté en fin de séance (TF1 à clôt@0.91 et Publicis à clôt@0.96), M6 signe une clôture parfaite à 1,00 avec un volume correct de 0,71x. La progression reste mesurée (+2,31% sur le jour et +5,30% sur 5 jours) et le titre reste peu corrélé au repli du Nasdaq ce soir.",
       "risque": "Un volume relatif modéré (0,71x) et la possibilité d'un reflux technique à l'ouverture après cinq séances positives (+5,30%).",
       "prix_decision_17h": 11.520000457763672,
+      "prix_entree": 11.46,
+      "evaluation": {
+        "date_evaluation": "2026-12-03",
+        "prix_entree": 11.46,
+        "scenarios": {
+          "ouverture": {
+            "prix": 11.42,
+            "pnl_eur": -1.75,
+            "pnl_pct": -0.35
+          },
+          "premiere_demi_heure": {
+            "prix": 11.44,
+            "pnl_eur": -0.87,
+            "pnl_pct": -0.17
+          },
+          "mi_journee": {
+            "prix": 11.42,
+            "pnl_eur": -1.75,
+            "pnl_pct": -0.35
+          },
+          "h17": {
+            "prix": 11.48,
+            "pnl_eur": 0.87,
+            "pnl_pct": 0.17
+          }
+        }
+      }
+    },
+    {
+      "id": "2026-12-03_MMT.PA",
+      "date_achat": "2026-12-03",
+      "ticker": "MMT.PA",
+      "nom": "Métropole Télévision (M6)",
+      "allocation_eur": 500.0,
+      "conviction": 54,
+      "catalyseur": "Poursuite du flux acheteur de fin de séance sur une valeur défensive non sur-étendue.",
+      "raisonnement": "Dans une shortlist où les plus fortes hausses du jour (Dassault Aviation, Thales, Mersen, STMicroelectronics) affichent déjà des gains cumulés de +9.8% à +13.7% sur 5 jours et risquent des prises de bénéfices à l'ouverture, MMT.PA offre un profil de force tranquille (+0.17% aujourd'hui, +3.61% sur 5 jours). Le titre termine proche de son plus-haut du jour (clôt@0.82) avec un ratio de volume solide (0.82x), nettement supérieur aux autres dossiers non étendus comme BIC (0.50x), sans dépendre d'un pari directionnel sur la tape américaine.",
+      "risque": "Absence de catalyseur spécifique immédiat et hausse du VIX (+6.09% à 19.50) pouvant peser sur l'appétit pour le risque à l'ouverture demain.",
+      "prix_decision_17h": 11.479999542236328,
       "prix_entree": null,
       "evaluation": null
     }
