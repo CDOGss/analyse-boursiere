@@ -5237,6 +5237,45 @@
       "raisonnement": "Dans une shortlist où les plus fortes hausses du jour (Dassault Aviation, Thales, Mersen, STMicroelectronics) affichent déjà des gains cumulés de +9.8% à +13.7% sur 5 jours et risquent des prises de bénéfices à l'ouverture, MMT.PA offre un profil de force tranquille (+0.17% aujourd'hui, +3.61% sur 5 jours). Le titre termine proche de son plus-haut du jour (clôt@0.82) avec un ratio de volume solide (0.82x), nettement supérieur aux autres dossiers non étendus comme BIC (0.50x), sans dépendre d'un pari directionnel sur la tape américaine.",
       "risque": "Absence de catalyseur spécifique immédiat et hausse du VIX (+6.09% à 19.50) pouvant peser sur l'appétit pour le risque à l'ouverture demain.",
       "prix_decision_17h": 11.479999542236328,
+      "prix_entree": 11.52,
+      "evaluation": {
+        "date_evaluation": "2026-12-04",
+        "prix_entree": 11.52,
+        "scenarios": {
+          "ouverture": {
+            "prix": 11.58,
+            "pnl_eur": 2.6,
+            "pnl_pct": 0.52
+          },
+          "premiere_demi_heure": {
+            "prix": 11.58,
+            "pnl_eur": 2.6,
+            "pnl_pct": 0.52
+          },
+          "mi_journee": {
+            "prix": 11.64,
+            "pnl_eur": 5.21,
+            "pnl_pct": 1.04
+          },
+          "h17": {
+            "prix": 11.74,
+            "pnl_eur": 9.55,
+            "pnl_pct": 1.91
+          }
+        }
+      }
+    },
+    {
+      "id": "2026-12-04_VIRP.PA",
+      "date_achat": "2026-12-04",
+      "ticker": "VIRP.PA",
+      "nom": "Virbac",
+      "allocation_eur": 500.0,
+      "conviction": 53,
+      "catalyseur": "Poursuite du flux acheteur institutionnel sur une valeur défensive de santé animale totalement décorrélée de la tech américaine.",
+      "raisonnement": "Dans une séance dominée par la baisse de Wall Street, Virbac affiche une force propre remarquable en clôturant au plus haut du jour (clôt@1.00) sur une hausse maîtrisée de +3,06 % et un ratio de volume de 0,82x, le plus soutenu parmi les valeurs au plus haut de la shortlist. Son profil défensif (santé animale) offre une bonne protection relative face à la purge du Nasdaq tout en prolongeant un momentum haussier sain (+6,00 % sur 5 jours).",
+      "risque": "Risque week-end (3 nuits d'exposition) dans un contexte de volatilité US élevée (VIX à 21,07) et possible prise de bénéfices à l'ouverture après +6,00 % sur 5 jours.",
+      "prix_decision_17h": 371.0,
       "prix_entree": null,
       "evaluation": null
     }
