@@ -1243,5 +1243,20 @@
         "session_pct": 0.27
       }
     }
+  },
+  "2026-12-07": {
+    "date_achat": "2026-12-04",
+    "overnight_pct": -0.151,
+    "session_pct": 0.255,
+    "autres": {
+      "stoxx600": {
+        "overnight_pct": -0.2,
+        "session_pct": -0.092
+      },
+      "msci_europe": {
+        "overnight_pct": -0.219,
+        "session_pct": -0.07
+      }
+    }
   }
 }

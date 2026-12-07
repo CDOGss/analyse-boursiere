@@ -5276,8 +5276,33 @@
       "raisonnement": "Dans une séance dominée par la baisse de Wall Street, Virbac affiche une force propre remarquable en clôturant au plus haut du jour (clôt@1.00) sur une hausse maîtrisée de +3,06 % et un ratio de volume de 0,82x, le plus soutenu parmi les valeurs au plus haut de la shortlist. Son profil défensif (santé animale) offre une bonne protection relative face à la purge du Nasdaq tout en prolongeant un momentum haussier sain (+6,00 % sur 5 jours).",
       "risque": "Risque week-end (3 nuits d'exposition) dans un contexte de volatilité US élevée (VIX à 21,07) et possible prise de bénéfices à l'ouverture après +6,00 % sur 5 jours.",
       "prix_decision_17h": 371.0,
-      "prix_entree": null,
-      "evaluation": null
+      "prix_entree": 371.0,
+      "evaluation": {
+        "date_evaluation": "2026-12-07",
+        "prix_entree": 371.0,
+        "scenarios": {
+          "ouverture": {
+            "prix": 369.0,
+            "pnl_eur": -2.7,
+            "pnl_pct": -0.54
+          },
+          "premiere_demi_heure": {
+            "prix": 371.5,
+            "pnl_eur": 0.67,
+            "pnl_pct": 0.13
+          },
+          "mi_journee": {
+            "prix": 371.5,
+            "pnl_eur": 0.67,
+            "pnl_pct": 0.13
+          },
+          "h17": {
+            "prix": 370.5,
+            "pnl_eur": -0.67,
+            "pnl_pct": -0.13
+          }
+        }
+      }
     }
   ]
 }
