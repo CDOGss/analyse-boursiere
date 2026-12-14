@@ -1,4 +1,4 @@
-# Bilan mensuel — mis à jour le 2026-12-10 17:06
+# Bilan mensuel — mis à jour le 2026-12-14 17:06
 
 ## Tableau de bord mensuel
 

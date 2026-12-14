@@ -5303,6 +5303,34 @@
           }
         }
       }
+    },
+    {
+      "id": "2026-12-14_VLTSA.PA",
+      "date_achat": "2026-12-14",
+      "ticker": "VLTSA.PA",
+      "nom": "Voltalia",
+      "allocation_eur": 500.0,
+      "conviction": 63,
+      "catalyseur": "Clôture exactement au plus haut du jour (clôt@1.00) avec un volume soutenu (0.93x), traduisant un courant acheteur spécifique jusqu'en fin de séance.",
+      "raisonnement": "Dans un marché parisien atone, Voltalia affiche une force propre nette (+3.11%) sans être sur-étendue sur cinq jours (+1.96%). Le ratio de volume de 0.93x, le plus élevé parmi les valeurs clôturant en haut de range, valide l'intérêt acheteur. Ce momentum de clôture au sommet, soutenu par une tape américaine verte et un VIX en baisse, favorise une prolongation haussière à l'ouverture demain matin.",
+      "risque": "Sensibilité aux taux ou retournement nocturne des marchés américains alors que le VIX reste au-dessus de 22.",
+      "prix_decision_17h": 3.6500000953674316,
+      "prix_entree": null,
+      "evaluation": null
+    },
+    {
+      "id": "2026-12-14_OPM.PA",
+      "date_achat": "2026-12-14",
+      "ticker": "OPM.PA",
+      "nom": "OPmobility (ex-Plastic Omnium)",
+      "allocation_eur": 500.0,
+      "conviction": 54,
+      "catalyseur": "Flux acheteur de fin de séance (clôt@0.93) en nette surperformance sur fond d'actualité européenne favorable au made in Europe automobile.",
+      "raisonnement": "OPmobility se distingue avec une hausse de 3.95% et une clôture proche du plus haut du jour (clôt@0.93), malgré un repli prononcé de Stellantis dans le secteur. La performance sur cinq jours reste contenue (+2.49%), limitant le risque d'essoufflement excessif, tandis que les votes en commissions au Parlement européen sur l'Industrial Accelerator Act soutiennent le thème de la préférence industrielle européenne. L'orientation haussière de Wall Street constitue un appui supplémentaire pour l'ouverture.",
+      "risque": "Volume modéré (0.66x) et possible prise de bénéfices matinale après une progression journalière proche de 4% dans un secteur automobile chahuté.",
+      "prix_decision_17h": 9.869999885559082,
+      "prix_entree": null,
+      "evaluation": null
     }
   ]
 }
