@@ -5315,8 +5315,33 @@
       "raisonnement": "Dans un marché parisien atone, Voltalia affiche une force propre nette (+3.11%) sans être sur-étendue sur cinq jours (+1.96%). Le ratio de volume de 0.93x, le plus élevé parmi les valeurs clôturant en haut de range, valide l'intérêt acheteur. Ce momentum de clôture au sommet, soutenu par une tape américaine verte et un VIX en baisse, favorise une prolongation haussière à l'ouverture demain matin.",
       "risque": "Sensibilité aux taux ou retournement nocturne des marchés américains alors que le VIX reste au-dessus de 22.",
       "prix_decision_17h": 3.6500000953674316,
-      "prix_entree": null,
-      "evaluation": null
+      "prix_entree": 3.6,
+      "evaluation": {
+        "date_evaluation": "2026-12-15",
+        "prix_entree": 3.6,
+        "scenarios": {
+          "ouverture": {
+            "prix": 3.57,
+            "pnl_eur": -4.17,
+            "pnl_pct": -0.83
+          },
+          "premiere_demi_heure": {
+            "prix": 3.57,
+            "pnl_eur": -4.17,
+            "pnl_pct": -0.83
+          },
+          "mi_journee": {
+            "prix": 3.495,
+            "pnl_eur": -14.58,
+            "pnl_pct": -2.92
+          },
+          "h17": {
+            "prix": 3.42,
+            "pnl_eur": -25.0,
+            "pnl_pct": -5.0
+          }
+        }
+      }
     },
     {
       "id": "2026-12-14_OPM.PA",
@@ -5329,6 +5354,59 @@
       "raisonnement": "OPmobility se distingue avec une hausse de 3.95% et une clôture proche du plus haut du jour (clôt@0.93), malgré un repli prononcé de Stellantis dans le secteur. La performance sur cinq jours reste contenue (+2.49%), limitant le risque d'essoufflement excessif, tandis que les votes en commissions au Parlement européen sur l'Industrial Accelerator Act soutiennent le thème de la préférence industrielle européenne. L'orientation haussière de Wall Street constitue un appui supplémentaire pour l'ouverture.",
       "risque": "Volume modéré (0.66x) et possible prise de bénéfices matinale après une progression journalière proche de 4% dans un secteur automobile chahuté.",
       "prix_decision_17h": 9.869999885559082,
+      "prix_entree": 9.815,
+      "evaluation": {
+        "date_evaluation": "2026-12-15",
+        "prix_entree": 9.815,
+        "scenarios": {
+          "ouverture": {
+            "prix": 9.99,
+            "pnl_eur": 8.91,
+            "pnl_pct": 1.78
+          },
+          "premiere_demi_heure": {
+            "prix": 10.05,
+            "pnl_eur": 11.97,
+            "pnl_pct": 2.39
+          },
+          "mi_journee": {
+            "prix": 10.05,
+            "pnl_eur": 11.97,
+            "pnl_pct": 2.39
+          },
+          "h17": {
+            "prix": 9.94,
+            "pnl_eur": 6.37,
+            "pnl_pct": 1.27
+          }
+        }
+      }
+    },
+    {
+      "id": "2026-12-15_RUI.PA",
+      "date_achat": "2026-12-15",
+      "ticker": "RUI.PA",
+      "nom": "Rubis",
+      "allocation_eur": 500.0,
+      "conviction": 58,
+      "catalyseur": "Poursuite du rebond technique et du flux acheteur de fin de séance dans un marché parisien lourd.",
+      "raisonnement": "Rubis se distingue nettement avec une hausse maîtrisée de +2,90% alors que le CAC 40 cède 1,24% et que le secteur pétrolier recule (TotalEnergies -2,83%). Le titre affiche une excellente tenue en fin de séance (clôt@0,81) soutenue par un volume solide (0,81x) et reste loin d'être sur-étendu avec une performance sur 5 jours encore négative (-4,31%), offrant une configuration de force tranquille peu exposée aux prises de bénéfices.",
+      "risque": "Climat global avide de prudence (VIX à 24,98 et S&P 500 dans le rouge) pouvant peser à l'ouverture en cas d'accélération baissière à Wall Street ce soir.",
+      "prix_decision_17h": 35.52000045776367,
+      "prix_entree": null,
+      "evaluation": null
+    },
+    {
+      "id": "2026-12-15_VIRP.PA",
+      "date_achat": "2026-12-15",
+      "ticker": "VIRP.PA",
+      "nom": "Virbac",
+      "allocation_eur": 500.0,
+      "conviction": 52,
+      "catalyseur": "Prolongation du momentum acheteur spécifique et des flux institutionnels de clôture sur la santé animale.",
+      "raisonnement": "Dans une séance dominée par les vendeurs, Virbac affiche une forte surperformance relative (+5,05%) accompagnée du volume le plus dynamique parmi les valeurs haussières de la shortlist (1,12x) et d'une clôture ferme dans le haut du range (clôt@0,77). L'appétit pour le secteur de la santé (illustré aujourd'hui par l'acquisition de Rhythm Pharmaceuticals par AstraZeneca et un sentiment positif sur Sanofi) soutient cette dynamique propre, tandis que la variation sur 5 jours (+3,78%) demeure modérée.",
+      "risque": "Après un bond de +5,05% sur la journée dans un environnement volatil (VIX à 24,98), le titre reste exposé à quelques prises de bénéfices dès l'ouverture.",
+      "prix_decision_17h": 384.5,
       "prix_entree": null,
       "evaluation": null
     }
