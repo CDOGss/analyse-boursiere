@@ -5393,8 +5393,33 @@
       "raisonnement": "Rubis se distingue nettement avec une hausse maîtrisée de +2,90% alors que le CAC 40 cède 1,24% et que le secteur pétrolier recule (TotalEnergies -2,83%). Le titre affiche une excellente tenue en fin de séance (clôt@0,81) soutenue par un volume solide (0,81x) et reste loin d'être sur-étendu avec une performance sur 5 jours encore négative (-4,31%), offrant une configuration de force tranquille peu exposée aux prises de bénéfices.",
       "risque": "Climat global avide de prudence (VIX à 24,98 et S&P 500 dans le rouge) pouvant peser à l'ouverture en cas d'accélération baissière à Wall Street ce soir.",
       "prix_decision_17h": 35.52000045776367,
-      "prix_entree": null,
-      "evaluation": null
+      "prix_entree": 35.64,
+      "evaluation": {
+        "date_evaluation": "2026-12-16",
+        "prix_entree": 35.64,
+        "scenarios": {
+          "ouverture": {
+            "prix": 35.57,
+            "pnl_eur": -0.98,
+            "pnl_pct": -0.2
+          },
+          "premiere_demi_heure": {
+            "prix": 35.72,
+            "pnl_eur": 1.12,
+            "pnl_pct": 0.22
+          },
+          "mi_journee": {
+            "prix": 35.58,
+            "pnl_eur": -0.84,
+            "pnl_pct": -0.17
+          },
+          "h17": {
+            "prix": 35.62,
+            "pnl_eur": -0.28,
+            "pnl_pct": -0.06
+          }
+        }
+      }
     },
     {
       "id": "2026-12-15_VIRP.PA",
@@ -5407,6 +5432,59 @@
       "raisonnement": "Dans une séance dominée par les vendeurs, Virbac affiche une forte surperformance relative (+5,05%) accompagnée du volume le plus dynamique parmi les valeurs haussières de la shortlist (1,12x) et d'une clôture ferme dans le haut du range (clôt@0,77). L'appétit pour le secteur de la santé (illustré aujourd'hui par l'acquisition de Rhythm Pharmaceuticals par AstraZeneca et un sentiment positif sur Sanofi) soutient cette dynamique propre, tandis que la variation sur 5 jours (+3,78%) demeure modérée.",
       "risque": "Après un bond de +5,05% sur la journée dans un environnement volatil (VIX à 24,98), le titre reste exposé à quelques prises de bénéfices dès l'ouverture.",
       "prix_decision_17h": 384.5,
+      "prix_entree": 386.5,
+      "evaluation": {
+        "date_evaluation": "2026-12-16",
+        "prix_entree": 386.5,
+        "scenarios": {
+          "ouverture": {
+            "prix": 386.0,
+            "pnl_eur": -0.65,
+            "pnl_pct": -0.13
+          },
+          "premiere_demi_heure": {
+            "prix": 389.5,
+            "pnl_eur": 3.88,
+            "pnl_pct": 0.78
+          },
+          "mi_journee": {
+            "prix": 388.5,
+            "pnl_eur": 2.59,
+            "pnl_pct": 0.52
+          },
+          "h17": {
+            "prix": 382.5,
+            "pnl_eur": -5.17,
+            "pnl_pct": -1.03
+          }
+        }
+      }
+    },
+    {
+      "id": "2026-12-16_VLTSA.PA",
+      "date_achat": "2026-12-16",
+      "ticker": "VLTSA.PA",
+      "nom": "Voltalia",
+      "allocation_eur": 500.0,
+      "conviction": 57,
+      "catalyseur": "Poursuite du fort flux acheteur spécifique observé à contre-courant du marché parisien.",
+      "raisonnement": "Dans un CAC 40 en baisse de 1,32%, Voltalia progresse de 1,61% avec un volume très soutenu de 2,41x sa moyenne et une clôture dans le haut de son range quotidien (clôt@0.72). Le titre n'est pas sur-étendu sur 5 jours (-1,42%), ce qui limite le risque de prises de bénéfices à l'ouverture et traduit une accumulation propre à la valeur.",
+      "risque": "Volatilité ambiante élevée (VIX à 24,87) et absence de relais haussier américain ce soir, sachant que ce pari reste sensible aux retournements nocturnes comme lors de la séance du 14 décembre.",
+      "prix_decision_17h": 3.4649999141693115,
+      "prix_entree": null,
+      "evaluation": null
+    },
+    {
+      "id": "2026-12-16_VRLA.PA",
+      "date_achat": "2026-12-16",
+      "ticker": "VRLA.PA",
+      "nom": "Verallia",
+      "allocation_eur": 500.0,
+      "conviction": 51,
+      "catalyseur": "Clôture exactement au plus haut du jour (clôt@1.00) signalant une pression acheteuse résiduelle en fin de séance.",
+      "raisonnement": "Verallia illustre une force tranquille en gagnant 0,78% à contre-tendance du marché, tout en terminant au sommet de sa fourchette intraday avec une hausse hebdomadaire modérée (+1,79% sur 5 jours). Ce profil défensif industriel offre une bonne diversification sectorielle face à Voltalia sans dépendre d'une hausse de Wall Street.",
+      "risque": "Ratio de volume modeste (0,51x) rendant le suivi acheteur de demain matin plus vulnérable en cas de dégradation de la tape américaine d'ici 22h.",
+      "prix_decision_17h": 19.360000610351562,
       "prix_entree": null,
       "evaluation": null
     }
