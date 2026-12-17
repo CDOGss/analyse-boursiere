@@ -5471,8 +5471,33 @@
       "raisonnement": "Dans un CAC 40 en baisse de 1,32%, Voltalia progresse de 1,61% avec un volume très soutenu de 2,41x sa moyenne et une clôture dans le haut de son range quotidien (clôt@0.72). Le titre n'est pas sur-étendu sur 5 jours (-1,42%), ce qui limite le risque de prises de bénéfices à l'ouverture et traduit une accumulation propre à la valeur.",
       "risque": "Volatilité ambiante élevée (VIX à 24,87) et absence de relais haussier américain ce soir, sachant que ce pari reste sensible aux retournements nocturnes comme lors de la séance du 14 décembre.",
       "prix_decision_17h": 3.4649999141693115,
-      "prix_entree": null,
-      "evaluation": null
+      "prix_entree": 3.44,
+      "evaluation": {
+        "date_evaluation": "2026-12-17",
+        "prix_entree": 3.44,
+        "scenarios": {
+          "ouverture": {
+            "prix": 3.44,
+            "pnl_eur": 0.0,
+            "pnl_pct": 0.0
+          },
+          "premiere_demi_heure": {
+            "prix": 3.465,
+            "pnl_eur": 3.63,
+            "pnl_pct": 0.73
+          },
+          "mi_journee": {
+            "prix": 3.455,
+            "pnl_eur": 2.18,
+            "pnl_pct": 0.44
+          },
+          "h17": {
+            "prix": 3.47,
+            "pnl_eur": 4.36,
+            "pnl_pct": 0.87
+          }
+        }
+      }
     },
     {
       "id": "2026-12-16_VRLA.PA",
@@ -5485,6 +5510,59 @@
       "raisonnement": "Verallia illustre une force tranquille en gagnant 0,78% à contre-tendance du marché, tout en terminant au sommet de sa fourchette intraday avec une hausse hebdomadaire modérée (+1,79% sur 5 jours). Ce profil défensif industriel offre une bonne diversification sectorielle face à Voltalia sans dépendre d'une hausse de Wall Street.",
       "risque": "Ratio de volume modeste (0,51x) rendant le suivi acheteur de demain matin plus vulnérable en cas de dégradation de la tape américaine d'ici 22h.",
       "prix_decision_17h": 19.360000610351562,
+      "prix_entree": 19.37,
+      "evaluation": {
+        "date_evaluation": "2026-12-17",
+        "prix_entree": 19.37,
+        "scenarios": {
+          "ouverture": {
+            "prix": 19.39,
+            "pnl_eur": 0.52,
+            "pnl_pct": 0.1
+          },
+          "premiere_demi_heure": {
+            "prix": 19.36,
+            "pnl_eur": -0.26,
+            "pnl_pct": -0.05
+          },
+          "mi_journee": {
+            "prix": 19.19,
+            "pnl_eur": -4.65,
+            "pnl_pct": -0.93
+          },
+          "h17": {
+            "prix": 18.94,
+            "pnl_eur": -11.1,
+            "pnl_pct": -2.22
+          }
+        }
+      }
+    },
+    {
+      "id": "2026-12-17_STLAP.PA",
+      "date_achat": "2026-12-17",
+      "ticker": "STLAP.PA",
+      "nom": "Stellantis",
+      "allocation_eur": 500.0,
+      "conviction": 62,
+      "catalyseur": "Poursuite du rebond technique et de l'absorption vendeuse avec un volume exceptionnel de 2,02x et un flux positif côté ADR US.",
+      "raisonnement": "Après une lourde chute de -13,35% sur 5 jours, le titre se stabilise aujourd'hui (+0,64% à 2,59 €) tout en clôturant près de son plus-haut du jour (clôt@0,85) dans des volumes doublés (2,02x), signe d'un courant acheteur spécifique en fin de séance. Le sentiment social sur l'ADR STLA est également favorable (+0,43, 5 avis haussiers contre 2 baissiers), ce qui peut entretenir la demande sur la cote américaine jusqu'à 22h dans un contexte S&P 500 très porteur.",
+      "risque": "Forte volatilité récente du titre et risque de reprise de la pression vendeuse sur le secteur automobile européen si l'appétit pour le risque américain s'essouffle en fin de séance US.",
+      "prix_decision_17h": 2.5940001010894775,
+      "prix_entree": null,
+      "evaluation": null
+    },
+    {
+      "id": "2026-12-17_VLA.PA",
+      "date_achat": "2026-12-17",
+      "ticker": "VLA.PA",
+      "nom": "Valneva",
+      "allocation_eur": 500.0,
+      "conviction": 58,
+      "catalyseur": "Prolongation de l'impulsion acheteuse de fin de séance après une clôture exactement au plus-haut du jour (clôt@1,00).",
+      "raisonnement": "Le titre signe un rebond net de +3,49% à 2,22 € sans être sur-étendu sur 5 jours (-2,84%), avec une clôture au plus-haut absolu de la séance (clôt@1,00) et le meilleur ratio de volume parmi les valeurs clôturant à 1,00 (0,74x, nettement au-dessus de la moyenne du marché). Ce flux acheteur régulier jusqu'à la cloche traduit une accumulation propre au dossier, soutenue par le repli marqué du VIX (-11,15%).",
+      "risque": "Absence de catalyseur d'actualité daté sur la valeur et sensibilité habituelle des biotechs aux prises de bénéfices rapides dès l'ouverture.",
+      "prix_decision_17h": 2.2239999771118164,
       "prix_entree": null,
       "evaluation": null
     }
