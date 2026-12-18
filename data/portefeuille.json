@@ -5549,8 +5549,33 @@
       "raisonnement": "Après une lourde chute de -13,35% sur 5 jours, le titre se stabilise aujourd'hui (+0,64% à 2,59 €) tout en clôturant près de son plus-haut du jour (clôt@0,85) dans des volumes doublés (2,02x), signe d'un courant acheteur spécifique en fin de séance. Le sentiment social sur l'ADR STLA est également favorable (+0,43, 5 avis haussiers contre 2 baissiers), ce qui peut entretenir la demande sur la cote américaine jusqu'à 22h dans un contexte S&P 500 très porteur.",
       "risque": "Forte volatilité récente du titre et risque de reprise de la pression vendeuse sur le secteur automobile européen si l'appétit pour le risque américain s'essouffle en fin de séance US.",
       "prix_decision_17h": 2.5940001010894775,
-      "prix_entree": null,
-      "evaluation": null
+      "prix_entree": 2.629,
+      "evaluation": {
+        "date_evaluation": "2026-12-18",
+        "prix_entree": 2.629,
+        "scenarios": {
+          "ouverture": {
+            "prix": 2.5675,
+            "pnl_eur": -11.7,
+            "pnl_pct": -2.34
+          },
+          "premiere_demi_heure": {
+            "prix": 2.5485,
+            "pnl_eur": -15.31,
+            "pnl_pct": -3.06
+          },
+          "mi_journee": {
+            "prix": 2.508,
+            "pnl_eur": -23.01,
+            "pnl_pct": -4.6
+          },
+          "h17": {
+            "prix": 2.6225,
+            "pnl_eur": -1.24,
+            "pnl_pct": -0.25
+          }
+        }
+      }
     },
     {
       "id": "2026-12-17_VLA.PA",
@@ -5563,6 +5588,45 @@
       "raisonnement": "Le titre signe un rebond net de +3,49% à 2,22 € sans être sur-étendu sur 5 jours (-2,84%), avec une clôture au plus-haut absolu de la séance (clôt@1,00) et le meilleur ratio de volume parmi les valeurs clôturant à 1,00 (0,74x, nettement au-dessus de la moyenne du marché). Ce flux acheteur régulier jusqu'à la cloche traduit une accumulation propre au dossier, soutenue par le repli marqué du VIX (-11,15%).",
       "risque": "Absence de catalyseur d'actualité daté sur la valeur et sensibilité habituelle des biotechs aux prises de bénéfices rapides dès l'ouverture.",
       "prix_decision_17h": 2.2239999771118164,
+      "prix_entree": 2.22,
+      "evaluation": {
+        "date_evaluation": "2026-12-18",
+        "prix_entree": 2.22,
+        "scenarios": {
+          "ouverture": {
+            "prix": 2.216,
+            "pnl_eur": -0.9,
+            "pnl_pct": -0.18
+          },
+          "premiere_demi_heure": {
+            "prix": 2.228,
+            "pnl_eur": 1.8,
+            "pnl_pct": 0.36
+          },
+          "mi_journee": {
+            "prix": 2.186,
+            "pnl_eur": -7.66,
+            "pnl_pct": -1.53
+          },
+          "h17": {
+            "prix": 2.172,
+            "pnl_eur": -10.81,
+            "pnl_pct": -2.16
+          }
+        }
+      }
+    },
+    {
+      "id": "2026-12-18_NK.PA",
+      "date_achat": "2026-12-18",
+      "ticker": "NK.PA",
+      "nom": "Imerys",
+      "allocation_eur": 500.0,
+      "conviction": 64,
+      "catalyseur": "Prolongement à l'ouverture de lundi du flux acheteur institutionnel constaté en clôture ce vendredi (clôture au plus haut exact du jour avec un volume de 1,55x).",
+      "raisonnement": "Imerys affiche une configuration de force tranquille idéale pour un pari overnight : le titre gagne 1,31% sur la séance dans un volume robuste de 1,55x la moyenne — l'un des rares flux véritablement soutenus de la cote aujourd'hui — et clôture à son plus haut du jour (clôt@1,00). Sa performance sur 5 jours reste légèrement négative (-0,96%), ce qui écarte tout risque de prise de bénéfices sur un titre sur-étendu. Ce momentum propre à la valeur est de surcroît soutenu par une tape américaine fermement verte et une détente marquée de la volatilité.",
+      "risque": "Exposition au risque de retournement macroéconomique ou géopolitique durant les trois nuits du week-end jusqu'à l'ouverture de lundi matin.",
+      "prix_decision_17h": 24.799999237060547,
       "prix_entree": null,
       "evaluation": null
     }

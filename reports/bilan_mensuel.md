@@ -1,4 +1,4 @@
-# Bilan mensuel — mis à jour le 2026-12-17 17:06
+# Bilan mensuel — mis à jour le 2026-12-18 17:06
 
 ## Tableau de bord mensuel
 
@@ -6,7 +6,7 @@ _Sortie de référence : **Ouverture**. Frais d'aller-retour estimés : 0.20% pa
 
 | Mois | Jours | Ouverture | 9h30 | Midi | 17h | Ouverture (net) | Réussite |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 2026-12 | 8 | 🟢 +31.42€ | 🟢 +53.30€ | 🟢 +28.20€ | 🟢 +2.68€ | 🟢 +17.42€ | 62% |
+| 2026-12 | 9 | 🟢 +18.82€ | 🟢 +39.79€ | 🔴 -2.47€ | 🔴 -9.37€ | 🟢 +2.82€ | 56% |
 | 2026-11 | 14 | 🟢 +19.27€ | 🟢 +14.40€ | 🟢 +61.52€ | 🟢 +90.91€ | 🔴 -0.73€ | 64% |
 | 2026-10 | 11 | 🔴 -0.81€ | 🔴 -23.35€ | 🔴 -0.95€ | 🔴 -43.46€ | 🔴 -16.81€ | 45% |
 | 2026-09 | 11 | 🟢 +30.52€ | 🟢 +0.80€ | 🔴 -8.70€ | 🔴 -32.13€ | 🟢 +11.52€ | 73% |
@@ -17,7 +17,7 @@ _Sortie de référence : **Ouverture**. Frais d'aller-retour estimés : 0.20% pa
 
 | Mois | Stratégie (ouv.) ★ | CAC overnight | Alpha ouv. ★ | Stratégie (17h) | CAC séance | Alpha 17h |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-12 | +17.42€ | +4.21€ | 🟢 +13.21€ | -11.32€ | +8.63€ | 🔴 -19.95€ |
+| 2026-12 | +2.82€ | +3.94€ | 🔴 -1.12€ | -25.37€ | +18.62€ | 🔴 -43.99€ |
 | 2026-11 | -0.73€ | -0.92€ | 🟢 +0.20€ | +70.91€ | +29.78€ | 🟢 +41.13€ |
 | 2026-10 | -16.81€ | -3.01€ | 🔴 -13.80€ | -59.46€ | -10.23€ | 🔴 -49.23€ |
 | 2026-09 | +11.52€ | +11.57€ | 🔴 -0.05€ | -51.13€ | -23.27€ | 🔴 -27.86€ |
@@ -31,7 +31,7 @@ _★ = sortie de référence (Ouverture). Alpha positif = la sélection bat « a
 _Meilleur/pire jour au scénario de référence (Ouverture)._
 
 - Meilleur jour : **2026-12-01** +25.60€ (ERA.PA+COV.PA)
-- Pire jour : **2026-12-07** -2.70€ (VIRP.PA)
+- Pire jour : **2026-12-18** -12.60€ (STLAP.PA+VLA.PA)
 
 | Date | Actions | Ouverture ★ | 9h30 | Midi | 17h |
 |---|---|---:|---:|---:|---:|
@@ -43,3 +43,4 @@ _Meilleur/pire jour au scénario de référence (Ouverture)._
 | 2026-12-15 | VLTSA.PA+OPM.PA | 🟢 +4.74€ | 🟢 +7.80€ | 🔴 -2.61€ | 🔴 -18.63€ |
 | 2026-12-16 | RUI.PA+VIRP.PA | 🔴 -1.63€ | 🟢 +5.00€ | 🟢 +1.75€ | 🔴 -5.45€ |
 | 2026-12-17 | VLTSA.PA+VRLA.PA | 🟢 +0.52€ | 🟢 +3.37€ | 🔴 -2.47€ | 🔴 -6.74€ |
+| 2026-12-18 | STLAP.PA+VLA.PA | 🔴 -12.60€ | 🔴 -13.51€ | 🔴 -30.67€ | 🔴 -12.05€ |

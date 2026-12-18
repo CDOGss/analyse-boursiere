@@ -2,22 +2,22 @@
 
 ## Métriques ajustées du risque (sortie ouverture, net de frais)
 
-_Basé sur 87 jour(s) évalué(s). Total net : +92.57€._
+_Basé sur 88 jour(s) évalué(s). Total net : +77.97€._
 
 | Métrique | Valeur | Lecture |
 |---|---:|---|
-| Sharpe (annualisé) | 1.97 | >1 bon, >2 excellent |
-| Sortino (annualisé) | 2.68 | pénalise la baisse |
+| Sharpe (annualisé) | 1.67 | >1 bon, >2 excellent |
+| Sortino (annualisé) | 2.21 | pénalise la baisse |
 | Max drawdown | -43.84€ | pire creux cumulé |
-| Profit factor | 1.49 | gains/pertes, >1,5 solide |
-| Taux de réussite | 52% | jours gagnants |
-| Espérance / jour | 1.06€ | gain moyen par séance |
+| Profit factor | 1.38 | gains/pertes, >1,5 solide |
+| Taux de réussite | 51% | jours gagnants |
+| Espérance / jour | 0.89€ | gain moyen par séance |
 | Gain moyen | 6.29€ | sur jours gagnants |
-| Perte moyenne | -4.54€ | sur jours perdants |
+| Perte moyenne | -4.77€ | sur jours perdants |
 
 **Significativité de l'alpha vs CAC 40 :**
 
-- Alpha moyen/jour : +0.058% (t-stat 0.58)
-- IC 95 % (bootstrap) : [-0.135% ; +0.266%]
+- Alpha moyen/jour : +0.041% (t-stat 0.41)
+- IC 95 % (bootstrap) : [-0.142% ; +0.237%]
 
-⚪ **Alpha non distinguable de zéro** (IC [-0.135% ; +0.266%] contient 0). Pas encore de preuve d'un edge — continue de mesurer.
+⚪ **Alpha non distinguable de zéro** (IC [-0.142% ; +0.237%] contient 0). Pas encore de preuve d'un edge — continue de mesurer.
