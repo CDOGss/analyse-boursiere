@@ -5627,6 +5627,59 @@
       "raisonnement": "Imerys affiche une configuration de force tranquille idéale pour un pari overnight : le titre gagne 1,31% sur la séance dans un volume robuste de 1,55x la moyenne — l'un des rares flux véritablement soutenus de la cote aujourd'hui — et clôture à son plus haut du jour (clôt@1,00). Sa performance sur 5 jours reste légèrement négative (-0,96%), ce qui écarte tout risque de prise de bénéfices sur un titre sur-étendu. Ce momentum propre à la valeur est de surcroît soutenu par une tape américaine fermement verte et une détente marquée de la volatilité.",
       "risque": "Exposition au risque de retournement macroéconomique ou géopolitique durant les trois nuits du week-end jusqu'à l'ouverture de lundi matin.",
       "prix_decision_17h": 24.799999237060547,
+      "prix_entree": 24.98,
+      "evaluation": {
+        "date_evaluation": "2026-12-21",
+        "prix_entree": 24.98,
+        "scenarios": {
+          "ouverture": {
+            "prix": 25.0,
+            "pnl_eur": 0.4,
+            "pnl_pct": 0.08
+          },
+          "premiere_demi_heure": {
+            "prix": 24.88,
+            "pnl_eur": -2.0,
+            "pnl_pct": -0.4
+          },
+          "mi_journee": {
+            "prix": 24.98,
+            "pnl_eur": 0.0,
+            "pnl_pct": 0.0
+          },
+          "h17": {
+            "prix": 24.88,
+            "pnl_eur": -2.0,
+            "pnl_pct": -0.4
+          }
+        }
+      }
+    },
+    {
+      "id": "2026-12-21_S30.PA",
+      "date_achat": "2026-12-21",
+      "ticker": "S30.PA",
+      "nom": "Solutions 30",
+      "allocation_eur": 500.0,
+      "conviction": 61,
+      "catalyseur": "Prolongation du flux acheteur de clôture (clôt@1.00) soutenu par un volume supérieur à la moyenne (1.21x) dans un environnement US porteur.",
+      "raisonnement": "Le titre affiche une clôture exactement au plus haut de sa séance (clôt@1.00) accompagnée d'un solide volume de 1.21x, signe d'une accumulation spécifique en fin de journée. Sa progression reste contenue sur cinq jours (+1.36%), ce qui limite le risque de prise de bénéfices immédiate à l'ouverture malgré la hausse du jour (+4.88%). Le biais haussier des indices américains devrait aider à préserver ce courant acheteur jusqu'à 9h00.",
+      "risque": "Valeur à faible nominal (0.41 euro) susceptible de subir des écarts de carnet ou de la volatilité au fixing d'ouverture en l'absence d'actualité dédiée.",
+      "prix_decision_17h": 0.40849998593330383,
+      "prix_entree": null,
+      "evaluation": null
+    },
+    {
+      "id": "2026-12-21_EAPI.PA",
+      "date_achat": "2026-12-21",
+      "ticker": "EAPI.PA",
+      "nom": "Euroapi",
+      "allocation_eur": 500.0,
+      "conviction": 59,
+      "catalyseur": "Poursuite du rebond technique matérialisé par le plus fort ratio de volume de la shortlist (1.23x) et une clôture près des sommets (clôt@0.84).",
+      "raisonnement": "Dans le secteur de la santé, Euroapi présente une dynamique saine avec un gain mesuré de +3.46% sur la séance et une performance négative sur cinq jours (-0.59%), écartant tout excès haussier préalable. Le volume de 1.23x témoigne d'un regain d'intérêt concret et la clôture dans le haut du range (0.84) confirme la maîtrise des acheteurs avant la cloche, offrant une belle diversification face aux services numériques.",
+      "risque": "Valeur de taille modeste ayant connu une tendance fragile à court terme (-0.59% sur 5 jours), exposée à un retournement nocturne du sentiment de marché.",
+      "prix_decision_17h": 0.8379999995231628,
       "prix_entree": null,
       "evaluation": null
     }
