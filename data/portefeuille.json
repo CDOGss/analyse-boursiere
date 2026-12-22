@@ -5666,8 +5666,33 @@
       "raisonnement": "Le titre affiche une clôture exactement au plus haut de sa séance (clôt@1.00) accompagnée d'un solide volume de 1.21x, signe d'une accumulation spécifique en fin de journée. Sa progression reste contenue sur cinq jours (+1.36%), ce qui limite le risque de prise de bénéfices immédiate à l'ouverture malgré la hausse du jour (+4.88%). Le biais haussier des indices américains devrait aider à préserver ce courant acheteur jusqu'à 9h00.",
       "risque": "Valeur à faible nominal (0.41 euro) susceptible de subir des écarts de carnet ou de la volatilité au fixing d'ouverture en l'absence d'actualité dédiée.",
       "prix_decision_17h": 0.40849998593330383,
-      "prix_entree": null,
-      "evaluation": null
+      "prix_entree": 0.4075,
+      "evaluation": {
+        "date_evaluation": "2026-12-22",
+        "prix_entree": 0.4075,
+        "scenarios": {
+          "ouverture": {
+            "prix": 0.4115,
+            "pnl_eur": 4.91,
+            "pnl_pct": 0.98
+          },
+          "premiere_demi_heure": {
+            "prix": 0.4075,
+            "pnl_eur": 0.0,
+            "pnl_pct": 0.0
+          },
+          "mi_journee": {
+            "prix": 0.4025,
+            "pnl_eur": -6.13,
+            "pnl_pct": -1.23
+          },
+          "h17": {
+            "prix": 0.404,
+            "pnl_eur": -4.29,
+            "pnl_pct": -0.86
+          }
+        }
+      }
     },
     {
       "id": "2026-12-21_EAPI.PA",
@@ -5680,6 +5705,45 @@
       "raisonnement": "Dans le secteur de la santé, Euroapi présente une dynamique saine avec un gain mesuré de +3.46% sur la séance et une performance négative sur cinq jours (-0.59%), écartant tout excès haussier préalable. Le volume de 1.23x témoigne d'un regain d'intérêt concret et la clôture dans le haut du range (0.84) confirme la maîtrise des acheteurs avant la cloche, offrant une belle diversification face aux services numériques.",
       "risque": "Valeur de taille modeste ayant connu une tendance fragile à court terme (-0.59% sur 5 jours), exposée à un retournement nocturne du sentiment de marché.",
       "prix_decision_17h": 0.8379999995231628,
+      "prix_entree": 0.852,
+      "evaluation": {
+        "date_evaluation": "2026-12-22",
+        "prix_entree": 0.852,
+        "scenarios": {
+          "ouverture": {
+            "prix": 0.865,
+            "pnl_eur": 7.63,
+            "pnl_pct": 1.53
+          },
+          "premiere_demi_heure": {
+            "prix": 0.864,
+            "pnl_eur": 7.04,
+            "pnl_pct": 1.41
+          },
+          "mi_journee": {
+            "prix": 0.833,
+            "pnl_eur": -11.15,
+            "pnl_pct": -2.23
+          },
+          "h17": {
+            "prix": 0.859,
+            "pnl_eur": 4.11,
+            "pnl_pct": 0.82
+          }
+        }
+      }
+    },
+    {
+      "id": "2026-12-22_UBI.PA",
+      "date_achat": "2026-12-22",
+      "ticker": "UBI.PA",
+      "nom": "Ubisoft",
+      "allocation_eur": 500.0,
+      "conviction": 58,
+      "catalyseur": "Poursuite du flux acheteur spécifique observé en fin de séance sur un titre non sur-étendu.",
+      "raisonnement": "Ubisoft affiche le profil le plus propre de la shortlist en combinant une clôture tout près de son plus haut du jour (clôt@0.91) et des volumes supérieurs à sa moyenne récente (1.02x). Sa progression du jour reste mesurée (+2,00%) après une semaine quasi stable (-0,38% sur 5 jours), ce qui limite le risque de prises de bénéfices à l'ouverture demain matin. Ce flux intrinsèque permet d'envisager un prolongement haussier à l'ouverture malgré la faiblesse du Nasdaq.",
+      "risque": "Dégradation supplémentaire du sentiment tech américain durant la soirée pouvant peser par contagion sur l'ensemble du secteur technologique et du jeu vidéo à l'ouverture parisienne.",
+      "prix_decision_17h": 4.189000129699707,
       "prix_entree": null,
       "evaluation": null
     }
