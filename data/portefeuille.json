@@ -5744,6 +5744,59 @@
       "raisonnement": "Ubisoft affiche le profil le plus propre de la shortlist en combinant une clôture tout près de son plus haut du jour (clôt@0.91) et des volumes supérieurs à sa moyenne récente (1.02x). Sa progression du jour reste mesurée (+2,00%) après une semaine quasi stable (-0,38% sur 5 jours), ce qui limite le risque de prises de bénéfices à l'ouverture demain matin. Ce flux intrinsèque permet d'envisager un prolongement haussier à l'ouverture malgré la faiblesse du Nasdaq.",
       "risque": "Dégradation supplémentaire du sentiment tech américain durant la soirée pouvant peser par contagion sur l'ensemble du secteur technologique et du jeu vidéo à l'ouverture parisienne.",
       "prix_decision_17h": 4.189000129699707,
+      "prix_entree": 4.199,
+      "evaluation": {
+        "date_evaluation": "2026-12-23",
+        "prix_entree": 4.199,
+        "scenarios": {
+          "ouverture": {
+            "prix": 4.138,
+            "pnl_eur": -7.26,
+            "pnl_pct": -1.45
+          },
+          "premiere_demi_heure": {
+            "prix": 4.187,
+            "pnl_eur": -1.43,
+            "pnl_pct": -0.29
+          },
+          "mi_journee": {
+            "prix": 4.279,
+            "pnl_eur": 9.53,
+            "pnl_pct": 1.91
+          },
+          "h17": {
+            "prix": 4.353,
+            "pnl_eur": 18.34,
+            "pnl_pct": 3.67
+          }
+        }
+      }
+    },
+    {
+      "id": "2026-12-23_ADP.PA",
+      "date_achat": "2026-12-23",
+      "ticker": "ADP.PA",
+      "nom": "Aéroports de Paris (ADP).",
+      "allocation_eur": 500.0,
+      "conviction": 66,
+      "catalyseur": "Poursuite du flux acheteur de clôture avec un titre qui termine au plus haut du jour (clôt@1.00) sur un volume supérieur à la moyenne (1,09x).",
+      "raisonnement": "ADP présente un profil de force tranquille idéal avec une hausse mesurée sur la séance (+1,92%) et sur 5 jours (+1,42%), écartant le risque de prise de bénéfices immédiate. Alors que la majorité de la cote traite dans des volumes très faibles, le ratio de volume de 1,09x combiné à une clôture exactement au sommet du range trahit un courant acheteur spécifique et régulier peu dépendant de la tech américaine.",
+      "risque": "Tape américaine négative pouvant peser sur le sentiment général à l'ouverture, et liquidité potentiellement réduite à la veille de Noël.",
+      "prix_decision_17h": 121.80000305175781,
+      "prix_entree": null,
+      "evaluation": null
+    },
+    {
+      "id": "2026-12-23_PLX.PA",
+      "date_achat": "2026-12-23",
+      "ticker": "PLX.PA",
+      "nom": "Pluxee",
+      "allocation_eur": 500.0,
+      "conviction": 57,
+      "catalyseur": "Flux acheteur soutenu matérialisé par le ratio de volume le plus élevé des valeurs haussières de la shortlist (1,52x) et une clôture dans le haut du range (clôt@0.78).",
+      "raisonnement": "Dans un contexte de volumes pré-fêtes généralement atones, Pluxee se distingue par une activité nettement supérieure à sa normale (1,52x) accompagnée d'une progression maîtrisée (+1,34% sur le jour, +4,40% sur 5 jours). Cette accumulation sans excès ni sur-extension offre une bonne assise pour prolonger le mouvement dès l'ouverture demain matin, indépendamment des valeurs technologiques US.",
+      "risque": "Clôture légèrement en retrait des plus hauts (0,78) et biais baissier de la séance américaine en cours pouvant freiner l'appétit pour le risque.",
+      "prix_decision_17h": 12.09000015258789,
       "prix_entree": null,
       "evaluation": null
     }
