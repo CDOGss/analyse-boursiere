@@ -5783,8 +5783,29 @@
       "raisonnement": "ADP présente un profil de force tranquille idéal avec une hausse mesurée sur la séance (+1,92%) et sur 5 jours (+1,42%), écartant le risque de prise de bénéfices immédiate. Alors que la majorité de la cote traite dans des volumes très faibles, le ratio de volume de 1,09x combiné à une clôture exactement au sommet du range trahit un courant acheteur spécifique et régulier peu dépendant de la tech américaine.",
       "risque": "Tape américaine négative pouvant peser sur le sentiment général à l'ouverture, et liquidité potentiellement réduite à la veille de Noël.",
       "prix_decision_17h": 121.80000305175781,
-      "prix_entree": null,
-      "evaluation": null
+      "prix_entree": 121.0,
+      "evaluation": {
+        "date_evaluation": "2026-12-24",
+        "prix_entree": 121.0,
+        "scenarios": {
+          "ouverture": {
+            "prix": 121.3,
+            "pnl_eur": 1.24,
+            "pnl_pct": 0.25
+          },
+          "premiere_demi_heure": {
+            "prix": 121.7,
+            "pnl_eur": 2.89,
+            "pnl_pct": 0.58
+          },
+          "mi_journee": {
+            "prix": 121.6,
+            "pnl_eur": 2.48,
+            "pnl_pct": 0.5
+          },
+          "h17": null
+        }
+      }
     },
     {
       "id": "2026-12-23_PLX.PA",
@@ -5797,6 +5818,55 @@
       "raisonnement": "Dans un contexte de volumes pré-fêtes généralement atones, Pluxee se distingue par une activité nettement supérieure à sa normale (1,52x) accompagnée d'une progression maîtrisée (+1,34% sur le jour, +4,40% sur 5 jours). Cette accumulation sans excès ni sur-extension offre une bonne assise pour prolonger le mouvement dès l'ouverture demain matin, indépendamment des valeurs technologiques US.",
       "risque": "Clôture légèrement en retrait des plus hauts (0,78) et biais baissier de la séance américaine en cours pouvant freiner l'appétit pour le risque.",
       "prix_decision_17h": 12.09000015258789,
+      "prix_entree": 12.06,
+      "evaluation": {
+        "date_evaluation": "2026-12-24",
+        "prix_entree": 12.06,
+        "scenarios": {
+          "ouverture": {
+            "prix": 12.085,
+            "pnl_eur": 1.04,
+            "pnl_pct": 0.21
+          },
+          "premiere_demi_heure": {
+            "prix": 12.13,
+            "pnl_eur": 2.9,
+            "pnl_pct": 0.58
+          },
+          "mi_journee": {
+            "prix": 12.22,
+            "pnl_eur": 6.63,
+            "pnl_pct": 1.33
+          },
+          "h17": null
+        }
+      }
+    },
+    {
+      "id": "2026-12-24_MAU.PA",
+      "date_achat": "2026-12-24",
+      "ticker": "MAU.PA",
+      "nom": "Maurel & Prom",
+      "allocation_eur": 500.0,
+      "conviction": 63,
+      "catalyseur": "Poursuite du flux acheteur de fin de séance matérialisé par une clôture au plus haut du jour (clôt@1.00) avec un volume soutenu (0.87x).",
+      "raisonnement": "Maurel & Prom affiche une force tranquille idéale pour un pari overnight : une progression mesurée de +0.78% sur la séance (+3.95% sur 5 jours) qui évite l'écueil d'un titre sur-étendu, combinée à une clôture exactement au sommet du range journalier (1.00). Dans un marché aux volumes très comprimés, son ratio de volume de 0.87x témoigne d'un véritable courant acheteur spécifique au titre, soutenu par une tape US positive.",
+      "risque": "Retournement des cours du pétrole ou du sentiment de marché durant la séance américaine et la trêve des fêtes.",
+      "prix_decision_17h": 6.449999809265137,
+      "prix_entree": null,
+      "evaluation": null
+    },
+    {
+      "id": "2026-12-24_RF.PA",
+      "date_achat": "2026-12-24",
+      "ticker": "RF.PA",
+      "nom": "Eurazeo",
+      "allocation_eur": 500.0,
+      "conviction": 53,
+      "catalyseur": "Prolongation du rebond de fin de séance après une semaine en retrait (-2.51% sur 5 jours), appuyée par une clôture au plus haut du jour (clôt@1.00).",
+      "raisonnement": "Dans un secteur nettement distinct de l'énergie, Eurazeo signe une clôture au plus haut (clôt@1.00) sur un gain de +3.21% qui efface une partie de son recul hebdomadaire (-2.51% sur 5 jours), limitant ainsi le risque de sur-extension. Bien que le ratio de volume reste modéré (0.52x), il demeure nettement supérieur à la majorité des valeurs de la cote aujourd'hui et bénéficie de l'appétit pour le risque reflété par la baisse du VIX et la hausse des indices US.",
+      "risque": "Volume relatif modeste (0.52x) pouvant accentuer la volatilité ou favoriser de légères prises de bénéfices à l'ouverture après le rebond de +3.21% du jour.",
+      "prix_decision_17h": 48.84000015258789,
       "prix_entree": null,
       "evaluation": null
     }
