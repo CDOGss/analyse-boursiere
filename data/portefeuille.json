@@ -5853,8 +5853,17 @@
       "raisonnement": "Maurel & Prom affiche une force tranquille idéale pour un pari overnight : une progression mesurée de +0.78% sur la séance (+3.95% sur 5 jours) qui évite l'écueil d'un titre sur-étendu, combinée à une clôture exactement au sommet du range journalier (1.00). Dans un marché aux volumes très comprimés, son ratio de volume de 0.87x témoigne d'un véritable courant acheteur spécifique au titre, soutenu par une tape US positive.",
       "risque": "Retournement des cours du pétrole ou du sentiment de marché durant la séance américaine et la trêve des fêtes.",
       "prix_decision_17h": 6.449999809265137,
-      "prix_entree": null,
-      "evaluation": null
+      "prix_entree": 6.45,
+      "evaluation": {
+        "date_evaluation": "2026-12-25",
+        "prix_entree": 6.45,
+        "scenarios": {
+          "ouverture": null,
+          "premiere_demi_heure": null,
+          "mi_journee": null,
+          "h17": null
+        }
+      }
     },
     {
       "id": "2026-12-24_RF.PA",
@@ -5867,6 +5876,29 @@
       "raisonnement": "Dans un secteur nettement distinct de l'énergie, Eurazeo signe une clôture au plus haut (clôt@1.00) sur un gain de +3.21% qui efface une partie de son recul hebdomadaire (-2.51% sur 5 jours), limitant ainsi le risque de sur-extension. Bien que le ratio de volume reste modéré (0.52x), il demeure nettement supérieur à la majorité des valeurs de la cote aujourd'hui et bénéficie de l'appétit pour le risque reflété par la baisse du VIX et la hausse des indices US.",
       "risque": "Volume relatif modeste (0.52x) pouvant accentuer la volatilité ou favoriser de légères prises de bénéfices à l'ouverture après le rebond de +3.21% du jour.",
       "prix_decision_17h": 48.84000015258789,
+      "prix_entree": 48.84,
+      "evaluation": {
+        "date_evaluation": "2026-12-25",
+        "prix_entree": 48.84,
+        "scenarios": {
+          "ouverture": null,
+          "premiere_demi_heure": null,
+          "mi_journee": null,
+          "h17": null
+        }
+      }
+    },
+    {
+      "id": "2026-12-25_MAU.PA",
+      "date_achat": "2026-12-25",
+      "ticker": "MAU.PA",
+      "nom": "Maurel & Prom",
+      "allocation_eur": 500.0,
+      "conviction": 63,
+      "catalyseur": "Clôture au plus haut du jour (clôt@1.00) avec un volume soutenu (0,87x) dans un marché globalement peu actif.",
+      "raisonnement": "Maurel & Prom affiche une force tranquille idéale pour un portage overnight, avec une hausse mesurée (+0,78% sur la séance et +3,95% sur 5 jours) qui limite le risque de prises de bénéfices à l'ouverture. Son ratio de volume de 0,87x se démarque nettement de l'inertie du marché et confirme un flux acheteur spécifique en fin de séance, soutenu par le contexte porteur sur le pétrole évoqué dans l'actualité (tensions autour du détroit d'Ormuz) et par une tape US bien orientée.",
+      "risque": "Exposition de trois nuits (week-end) à d'éventuelles annonces géopolitiques ou variations brutales des cours du brut, combinée à des carnets potentiellement creux en période de fêtes.",
+      "prix_decision_17h": 6.449999809265137,
       "prix_entree": null,
       "evaluation": null
     }
