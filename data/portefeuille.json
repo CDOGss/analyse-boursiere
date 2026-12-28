@@ -5899,6 +5899,45 @@
       "raisonnement": "Maurel & Prom affiche une force tranquille idéale pour un portage overnight, avec une hausse mesurée (+0,78% sur la séance et +3,95% sur 5 jours) qui limite le risque de prises de bénéfices à l'ouverture. Son ratio de volume de 0,87x se démarque nettement de l'inertie du marché et confirme un flux acheteur spécifique en fin de séance, soutenu par le contexte porteur sur le pétrole évoqué dans l'actualité (tensions autour du détroit d'Ormuz) et par une tape US bien orientée.",
       "risque": "Exposition de trois nuits (week-end) à d'éventuelles annonces géopolitiques ou variations brutales des cours du brut, combinée à des carnets potentiellement creux en période de fêtes.",
       "prix_decision_17h": 6.449999809265137,
+      "prix_entree": 6.45,
+      "evaluation": {
+        "date_evaluation": "2026-12-28",
+        "prix_entree": 6.45,
+        "scenarios": {
+          "ouverture": {
+            "prix": 6.425,
+            "pnl_eur": -1.94,
+            "pnl_pct": -0.39
+          },
+          "premiere_demi_heure": {
+            "prix": 6.48,
+            "pnl_eur": 2.33,
+            "pnl_pct": 0.47
+          },
+          "mi_journee": {
+            "prix": 6.5,
+            "pnl_eur": 3.88,
+            "pnl_pct": 0.78
+          },
+          "h17": {
+            "prix": 6.48,
+            "pnl_eur": 2.33,
+            "pnl_pct": 0.47
+          }
+        }
+      }
+    },
+    {
+      "id": "2026-12-28_VLTSA.PA",
+      "date_achat": "2026-12-28",
+      "ticker": "VLTSA.PA",
+      "nom": "Voltalia",
+      "allocation_eur": 500.0,
+      "conviction": 56,
+      "catalyseur": "Prolongation du flux acheteur de fin de séance matérialisé par une clôture exacte au plus-haut du jour (clôt@1.00).",
+      "raisonnement": "Dans un marché parisien déserté entre les fêtes, Voltalia affiche un flux acheteur spécifique très net en clôturant sur son plus-haut du jour (+1.70% à 3.59 EUR) avec un ratio de volume de 0.62x nettement supérieur à la moyenne de la cote. Sa progression reste mesurée sur 5 jours (+4.82%), évitant le piège d'un titre sur-étendu exposé aux prises de bénéfices, tout en restant peu corrélée à la faiblesse technologique américaine.",
+      "risque": "Tape US négative et rebond du VIX (+9.99%) susceptibles de peser sur l'appétit pour les petites et moyennes capitalisations à l'ouverture si Wall Street accentue son repli d'ici 22h.",
+      "prix_decision_17h": 3.5850000381469727,
       "prix_entree": null,
       "evaluation": null
     }
