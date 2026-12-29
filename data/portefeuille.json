@@ -5938,8 +5938,33 @@
       "raisonnement": "Dans un marché parisien déserté entre les fêtes, Voltalia affiche un flux acheteur spécifique très net en clôturant sur son plus-haut du jour (+1.70% à 3.59 EUR) avec un ratio de volume de 0.62x nettement supérieur à la moyenne de la cote. Sa progression reste mesurée sur 5 jours (+4.82%), évitant le piège d'un titre sur-étendu exposé aux prises de bénéfices, tout en restant peu corrélée à la faiblesse technologique américaine.",
       "risque": "Tape US négative et rebond du VIX (+9.99%) susceptibles de peser sur l'appétit pour les petites et moyennes capitalisations à l'ouverture si Wall Street accentue son repli d'ici 22h.",
       "prix_decision_17h": 3.5850000381469727,
-      "prix_entree": null,
-      "evaluation": null
+      "prix_entree": 3.58,
+      "evaluation": {
+        "date_evaluation": "2026-12-29",
+        "prix_entree": 3.58,
+        "scenarios": {
+          "ouverture": {
+            "prix": 3.655,
+            "pnl_eur": 10.47,
+            "pnl_pct": 2.09
+          },
+          "premiere_demi_heure": {
+            "prix": 3.665,
+            "pnl_eur": 11.87,
+            "pnl_pct": 2.37
+          },
+          "mi_journee": {
+            "prix": 3.595,
+            "pnl_eur": 2.09,
+            "pnl_pct": 0.42
+          },
+          "h17": {
+            "prix": 3.615,
+            "pnl_eur": 4.89,
+            "pnl_pct": 0.98
+          }
+        }
+      }
     }
   ]
 }
