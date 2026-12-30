@@ -5965,6 +5965,20 @@
           }
         }
       }
+    },
+    {
+      "id": "2026-12-30_ATO.PA",
+      "date_achat": "2026-12-30",
+      "ticker": "ATO.PA",
+      "nom": "Atos",
+      "allocation_eur": 500.0,
+      "conviction": 52,
+      "catalyseur": "Poursuite du fort flux acheteur spécifique observé jusqu'à la clôture (clôt@0.89 avec un volume relatif de 0.95x dans un marché globalement déserté).",
+      "raisonnement": "Dans une séance de trêve hivernale où la majorité de la cote affiche des volumes inférieurs à 0.25x, Atos se démarque nettement avec un volume quasi normal (0.95x) et une clôture proche des plus hauts du jour (clôt@0.89). Cette dynamique de +4.82% à contre-courant d'un Nasdaq baissier (-0.50%) traduit un flux acheteur propre au titre susceptible de prolonger son inertie dès l'ouverture demain. En l'absence d'autre candidat convaincant dans un secteur distinct, une sélection unique est privilégiée.",
+      "risque": "Titre déjà bien avancé (+4.82% sur la séance et +10.97% sur 5 jours), exposant à des prises de bénéfices à l'ouverture, amplifiées si la baisse des valeurs technologiques US se creuse ce soir.",
+      "prix_decision_17h": 29.139999389648438,
+      "prix_entree": null,
+      "evaluation": null
     }
   ]
 }
