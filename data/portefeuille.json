@@ -5977,6 +5977,41 @@
       "raisonnement": "Dans une séance de trêve hivernale où la majorité de la cote affiche des volumes inférieurs à 0.25x, Atos se démarque nettement avec un volume quasi normal (0.95x) et une clôture proche des plus hauts du jour (clôt@0.89). Cette dynamique de +4.82% à contre-courant d'un Nasdaq baissier (-0.50%) traduit un flux acheteur propre au titre susceptible de prolonger son inertie dès l'ouverture demain. En l'absence d'autre candidat convaincant dans un secteur distinct, une sélection unique est privilégiée.",
       "risque": "Titre déjà bien avancé (+4.82% sur la séance et +10.97% sur 5 jours), exposant à des prises de bénéfices à l'ouverture, amplifiées si la baisse des valeurs technologiques US se creuse ce soir.",
       "prix_decision_17h": 29.139999389648438,
+      "prix_entree": 29.18,
+      "evaluation": {
+        "date_evaluation": "2026-12-31",
+        "prix_entree": 29.18,
+        "scenarios": {
+          "ouverture": {
+            "prix": 29.52,
+            "pnl_eur": 5.83,
+            "pnl_pct": 1.17
+          },
+          "premiere_demi_heure": {
+            "prix": 28.26,
+            "pnl_eur": -15.76,
+            "pnl_pct": -3.15
+          },
+          "mi_journee": {
+            "prix": 28.42,
+            "pnl_eur": -13.02,
+            "pnl_pct": -2.6
+          },
+          "h17": null
+        }
+      }
+    },
+    {
+      "id": "2026-12-31_MAU.PA",
+      "date_achat": "2026-12-31",
+      "ticker": "MAU.PA",
+      "nom": "Maurel & Prom",
+      "allocation_eur": 500.0,
+      "conviction": 56,
+      "catalyseur": "Prolongation du flux acheteur de fin de séance sur une valeur énergie indépendante décorrélée de la tech américaine.",
+      "raisonnement": "Dans un marché parisien morose et face à une tape US rouge, Maurel & Prom affiche une surperformance spécifique nette (+2,14% sur la séance, +4,53% sur 5 jours) tout en restant à un niveau d'extension mesuré. Le titre clôture tout près de son plus-haut du jour (clôt@0,97) avec un ratio de volume de 0,72x, particulièrement solide pour une veille de jour férié et bien supérieur à celui des autres valeurs défensives de la shortlist. Ce flux propre contraste avec la faiblesse de TotalEnergies (-0,30%, clôt@0,43) et ne repose pas sur un simple bêta Nasdaq.",
+      "risque": "Régime risk-off aux États-Unis (VIX +9,39%) pouvant peser sur les matières premières et le secteur pétrolier d'ici la réouverture, amplifié par la coupure du jour férié qui allonge le portage.",
+      "prix_decision_17h": 6.690000057220459,
       "prix_entree": null,
       "evaluation": null
     }
