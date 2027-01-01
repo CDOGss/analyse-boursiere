@@ -1,4 +1,4 @@
-# Bilan mensuel — mis à jour le 2026-12-31 17:06
+# Bilan mensuel — mis à jour le 2027-01-01 17:06
 
 ## Tableau de bord mensuel
 
@@ -6,6 +6,7 @@ _Sortie de référence : **Ouverture**. Frais d'aller-retour estimés : 0.20% pa
 
 | Mois | Jours | Ouverture | 9h30 | Midi | 17h | Ouverture (net) | Réussite |
 |---|---:|---:|---:|---:|---:|---:|---:|
+| 2027-01 | 1 | 🟢 +0.00€ | 🟢 +0.00€ | 🟢 +0.00€ | 🟢 +0.00€ | 🔴 -1.00€ | 0% |
 | 2026-12 | 17 | 🟢 +41.14€ | 🟢 +47.63€ | 🔴 -8.16€ | 🟢 +14.01€ | 🟢 +14.14€ | 59% |
 | 2026-11 | 14 | 🟢 +19.27€ | 🟢 +14.40€ | 🟢 +61.52€ | 🟢 +90.91€ | 🔴 -0.73€ | 64% |
 | 2026-10 | 11 | 🔴 -0.81€ | 🔴 -23.35€ | 🔴 -0.95€ | 🔴 -43.46€ | 🔴 -16.81€ | 45% |
@@ -26,29 +27,11 @@ _Sortie de référence : **Ouverture**. Frais d'aller-retour estimés : 0.20% pa
 
 _★ = sortie de référence (Ouverture). Alpha positif = la sélection bat « acheter le CAC chaque soir ». C'est le vrai juge de la stratégie._
 
-### Détail du mois 2026-12 (jour par jour)
+### Détail du mois 2027-01 (jour par jour)
 
 _Meilleur/pire jour au scénario de référence (Ouverture)._
 
-- Meilleur jour : **2026-12-01** +25.60€ (ERA.PA+COV.PA)
-- Pire jour : **2026-12-18** -12.60€ (STLAP.PA+VLA.PA)
 
 | Date | Actions | Ouverture ★ | 9h30 | Midi | 17h |
 |---|---|---:|---:|---:|---:|
-| 2026-12-01 | ERA.PA+COV.PA | 🟢 +25.60€ | 🟢 +30.93€ | 🟢 +20.03€ | 🟢 +20.08€ |
-| 2026-12-02 | ALTA.PA+MMT.PA | 🔴 -0.21€ | 🔴 -0.87€ | 🟢 +8.22€ | 🟢 +10.89€ |
-| 2026-12-03 | RCO.PA+MMT.PA | 🟢 +2.50€ | 🟢 +3.80€ | 🔴 -2.60€ | 🔴 -6.35€ |
-| 2026-12-04 | MMT.PA | 🟢 +2.60€ | 🟢 +2.60€ | 🟢 +5.21€ | 🟢 +9.55€ |
-| 2026-12-07 | VIRP.PA | 🔴 -2.70€ | 🟢 +0.67€ | 🟢 +0.67€ | 🔴 -0.67€ |
-| 2026-12-15 | VLTSA.PA+OPM.PA | 🟢 +4.74€ | 🟢 +7.80€ | 🔴 -2.61€ | 🔴 -18.63€ |
-| 2026-12-16 | RUI.PA+VIRP.PA | 🔴 -1.63€ | 🟢 +5.00€ | 🟢 +1.75€ | 🔴 -5.45€ |
-| 2026-12-17 | VLTSA.PA+VRLA.PA | 🟢 +0.52€ | 🟢 +3.37€ | 🔴 -2.47€ | 🔴 -6.74€ |
-| 2026-12-18 | STLAP.PA+VLA.PA | 🔴 -12.60€ | 🔴 -13.51€ | 🔴 -30.67€ | 🔴 -12.05€ |
-| 2026-12-21 | NK.PA | 🟢 +0.40€ | 🔴 -2.00€ | 🟢 +0.00€ | 🔴 -2.00€ |
-| 2026-12-22 | S30.PA+EAPI.PA | 🟢 +12.54€ | 🟢 +7.04€ | 🔴 -17.28€ | 🔴 -0.18€ |
-| 2026-12-23 | UBI.PA | 🔴 -7.26€ | 🔴 -1.43€ | 🟢 +9.53€ | 🟢 +18.34€ |
-| 2026-12-24 | ADP.PA+PLX.PA | 🟢 +2.28€ | 🟢 +5.79€ | 🟢 +9.11€ | n/d |
-| 2026-12-25 | MAU.PA+RF.PA | n/d | n/d | n/d | n/d |
-| 2026-12-28 | MAU.PA | 🔴 -1.94€ | 🟢 +2.33€ | 🟢 +3.88€ | 🟢 +2.33€ |
-| 2026-12-29 | VLTSA.PA | 🟢 +10.47€ | 🟢 +11.87€ | 🟢 +2.09€ | 🟢 +4.89€ |
-| 2026-12-31 | ATO.PA | 🟢 +5.83€ | 🔴 -15.76€ | 🔴 -13.02€ | n/d |
+| 2027-01-01 | MAU.PA | n/d | n/d | n/d | n/d |

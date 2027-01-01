@@ -6012,6 +6012,29 @@
       "raisonnement": "Dans un marché parisien morose et face à une tape US rouge, Maurel & Prom affiche une surperformance spécifique nette (+2,14% sur la séance, +4,53% sur 5 jours) tout en restant à un niveau d'extension mesuré. Le titre clôture tout près de son plus-haut du jour (clôt@0,97) avec un ratio de volume de 0,72x, particulièrement solide pour une veille de jour férié et bien supérieur à celui des autres valeurs défensives de la shortlist. Ce flux propre contraste avec la faiblesse de TotalEnergies (-0,30%, clôt@0,43) et ne repose pas sur un simple bêta Nasdaq.",
       "risque": "Régime risk-off aux États-Unis (VIX +9,39%) pouvant peser sur les matières premières et le secteur pétrolier d'ici la réouverture, amplifié par la coupure du jour férié qui allonge le portage.",
       "prix_decision_17h": 6.690000057220459,
+      "prix_entree": 6.69,
+      "evaluation": {
+        "date_evaluation": "2027-01-01",
+        "prix_entree": 6.69,
+        "scenarios": {
+          "ouverture": null,
+          "premiere_demi_heure": null,
+          "mi_journee": null,
+          "h17": null
+        }
+      }
+    },
+    {
+      "id": "2027-01-01_MAU.PA",
+      "date_achat": "2027-01-01",
+      "ticker": "MAU.PA",
+      "nom": "Maurel & Prom",
+      "allocation_eur": 500.0,
+      "conviction": 53,
+      "catalyseur": "Prolongation du flux acheteur de fin de séance sur le secteur énergie dans un contexte de tensions sur l'approvisionnement gazier avec l'entrée en vigueur ce 1er janvier de l'embargo de l'UE sur le GNL russe.",
+      "raisonnement": "Dans un marché parisien hésitant et sous-liquide, Maurel & Prom affiche l'un des meilleurs ratios de volume de la cote (0,72x) combiné à une progression solide de +2,14% et une clôture quasi au plus haut du jour (clôt@0,97). Cette force spécifique et décorrelée du repli technologique américain traduit un courant acheteur net sur le titre, sans excès sur 5 jours (+4,53%).",
+      "risque": "Portage sur trois nuits (week-end) exposé aux variations des cours du brut et à la faiblesse de la tape américaine (-0,90% sur le S&P 500).",
+      "prix_decision_17h": 6.690000057220459,
       "prix_entree": null,
       "evaluation": null
     }
